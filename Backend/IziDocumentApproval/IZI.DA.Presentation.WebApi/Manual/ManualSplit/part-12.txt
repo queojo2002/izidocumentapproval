@@ -1,0 +1,482 @@
+Ứng dụng 
+Chức năng ứng dụng dùng để tạo các phiếu và gửi duyệt nếu ứng dụng đó có cấu hình quy trình. Các ứng dụng này được tạo ở phần Quản lý ứng dụng và chỉ truy cập được khi ứng dụng được gắn vào một menu trong Quản lý menu. Mỗi ứng dụng chỉ được gắn cho một menu và người dùng sẽ truy cập ứng dụng thông qua cách nhấn vào menu có liên kết với ứng dụng đó.
+Dữ liệu ứng dụng
+Thêm mới dữ liệu ứng dụng
+Để thêm mới dữ liệu ứng dụng ta nhấn vào nút Thêm mới dữ liệu, sau đó form giao diện thêm mới dữ liện hiển thị. Các trường dữ  liệu trong form chính là các trường dữ liệu đã cấu hình cho ứng dụng trong phần Quản lý ứng dụng. Mỗi dòng dữ liệu trong ứng dụng còn được gọi là phiếu.
+Sau khi điền đủ thông tin phiếu ta nhấn Lưu nháp để lưu phiếu hoặc nhấn Gửi duyệt để thêm phiếu và gửi duyệt hoặc nhấn Hủy bỏ để đóng form.
+Nếu nhấn Gửi duyệt thì form gửi duyệt sẽ hiện ra và tùy theo cấu hình bước duyệt mà người tạo phiếu sẽ chọn người duyệt.
+Chỉnh sửa dữ liệu ứng dụng
+Để chỉnh sửa dữ liệu ứng dụng ta nhấn vào biểu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn chỉnh sửa sau đó chọn Chỉnh sửa.
+Chỉ được chỉnh sửa phiếu khi phiếu đó là bản nháp hoặc đang trong quy trình và được yêu cầu chỉnh sửa.
+Khi form giao diện chỉnh sửa hiện ra ta thực hiện chỉnh sửa cần thiết và nhấn Lư thay đổi để lưu lại dữ liệu vào hệ thống hoặc nhấn Gửi duyệt để gửi phiếu đi. 
+Xóa dữ liệu ứng dụng
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Ký duyệt dữ liệu ứng dụng
+Khi thêm mới một phiếu nếu ứng dụng đó có cấu hình quy trình thì phiếu được tạo sẽ tự động đi vào gửi duyệt quy trình bắt đầu từ bước thứ nhất, trạng thái phiếu sẽ hiển thị tương ứng với các các bước quy trình.
+Đối với ứng dụng không có quy trình thì người dùng vẫn tạo phiếu và thêm sửa xóa mà không có điều kiện ràng buộc.
+Người tạo phiếu
+Đây là giao diện của người tạo phiếu khi phiếu đang thực hiện quy trình, giao diện chỉ hiển thị những phiếu của người dùng đó tạo, mỗi người dùng không thể nhìn thấy và thao tác trên phiếu của người dùng khác.
+Các phiếu sẽ chia theo các tab hiện thị.
+Người duyệt phiếu
+Đây là giao diện của người nằm trong quy trình duyệt khi truy cập ứng dụng đó để duyệt phiếu. Ví dụ: Leader, Hr,… Khi phiếu được gửi duyệt đến bước của chức vụ, vai trò nào thì chỉ người có chức vụ, vai trò tương ứng mới có quyền thấy và duyệt được phiếu.
+Để thực hiện duyệt phiếu người duyệt cần nhấn vào mã phiếu của phiếu muốn duyệt. Sau đó một form giao diện xem chi tiết và duyệt phiếu sẽ hiển thị, lúc này người duyệt sẽ thực hiện duyệt phiếu bằng cách nhấn vào các nút Duyệt hoặc Từ chối hoặc Yêu cầu thay đổi hoặc Uỷ quyền cho người khác duyệt ở bước này tùy theo ý muốn của người duyệt.
+Sau khi người duyệt đã chọn 1 trong các loại duyệt tiếp theo một form xác nhận yêu cầu hiển thị, nhập ghi chú và chọn người duyệt cho bước tiếp theo (Nếu có)  nhấn nút Đồng ý để hoàn thành bước duyệt hoặc nhấn nút Hủy để đóng form.
+Xem chi tiếp dữ liệu ứng dụng
+Để xem chi tiết một dữ liệu ứng dụng ta mã phiếu của dòng dữ liệu muốn xem chi tiết 
+Nhật ký hoạt động phiếu
+Để chỉnh sửa dữ liệu ứng dụng ta nhấn vào biểu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn chỉnh sửa sau đó chọn Nhật ký hoạt động
+Giao diện xem nhật ký hiện ra gồm 2 tab, tab đầu tiên là lịch sử phê duyệt của phiếu và tab thứ 2 là nhật ký hoạt động của phiếu.
+Thêm mô tả và tệp đính kèm
+Người tạo và người duyệt có thể thêm tệp đính kèm khi phiếu đang trong quá trình ký duyệt.
+Để thêm mô tả và tệp đính kèm ta nhấn vào bánh răng ở cột hiệu chỉnh tại phiếu muốn thêm và chọn Thêm mô tả và tệp đính kèm.
+Khi form hiển thị ta chọn tệp và nhập mô tả sau đó nhấn Xác nhận để thêm tệp đính kèm cho phiếu.
+ Để xóa tệp đính kèm ta chọn mọt hoặc nhiều tệp cần xóa rồi nhấn Xóa…mục. Ta chỉ có thể xóa những tệp mà mình thêm vào, không thể xóa tệp của người khác thêm.
+Người theo dõi phiếu 
+Chức năng này dùng để thêm người theo dõi vào phiếu. Người được thêm theo dõi sẽ có thể xem trạng thái xử lý, lịch sử, và các cập nhật của phiếu nhưng không có quyền chỉnh sửa hoặc phê duyệt. 
+Để thêm người theo dõi ta nhấn vào bánh răng ở cột hiệu chỉnh tại phiếu muốn thêm và chọn Thêm người theo dõi.
+Khi form thêm mới hiện ra ta nhập đủ thông tin và nhấn Xác nhận để thêm người theo dõi.
+Muốn xóa người theo dõi ta tích chọn những người cần xóa và nhấn Xóa để xóa người theo dõi.
+Tạo công việc
+Sau khi phiếu được duyệt và hoàn thành thì ta mới có thể tạo công việc cho phiếu đó.
+Để tạo công việc ta nhấn vào bánh răng ở cột hiệu chỉnh tại phiếu muốn tạo và chọn Tạo công việc.
+Sau khi form Thêm mới hiện ra ta nhập đủ thông tin cần thiết rồi nhấn Xác nhận giao công việc để tạo công việc cho phiếu hoặc nhấn Hủy để xóa dữ liệu trong form. Công việc sau khi được tạo sẽ nằm ở phần quản lý công việc.
+Tạo văn bản nội bộ
+Sau khi phiếu được duyệt và hoàn thành thì ta mới có thể tạo văn bản nội bộ cho phiếu đó.
+Để tạo văn bản nội bộ ta nhấn vào bánh răng ở cột hiệu chỉnh tại phiếu muốn tạo và chọn Tạo văn bản nội bộ.
+Khi form thêm mới hiện ra ta nhập đủ thông tin cần thiết và nhấn Lưu để tạo văn bản nội bộ cho phiếu hoặc nhấn Xóa để xóa dữ liệu trong form. Văn bản nội bộ được tạo sẽ nằm trong Văn bản nội bộ ở phần quản lý văn bản.
+Nhập liệu các trường đặc biệt
+Lookup (Tìm kiếm)
+Là trường cho phép chọn một hoặc nhiều bản ghi từ ứng dụng khác.
+Hiển thị theo dạng dropdown để người dùng chọn.
+Ví dụ: lookup với ứng dụng đích là app Công tác
+Detail (Chi tiết)
+Là bảng nhập liệu lồng trong form.
+Người dùng nhấn “Thêm dòng” để nhập từng dòng dữ liệu con (VD: chi tiết công tác, vật tư…).
+Có thể nhập nhiều dòng theo nhu cầu.
+Ví dụ Detail với ứng dụng đích là CT-Detail-congty sau khi tạo xong phiếu công tác thì ở ứng dụng CT-Detail-congty cũng sẽ sinh ra các dòng dữ liệu vừa nhập.
+Dữ liệu sinh ra ở ứng dụng CT-Detail-congty như hình bên dưới
+Calculate (Tính toán)
+Là trường không cho nhập, giá trị sẽ tự động tính toán dựa trên các trường khác.
+Ví dụ: Tổng tiền = Số lượng x Đơn giá.
+Ta chỉ càn nhập Số lượng và Đơn giá, Tổng tiền sẽ tự tính bằng Số lượng x Đơn giá
+List User / List Unit
+Trường cho phép chọn người dùng hoặc đơn vị có trong hệ thống dưới dạng dropdown
+Có thể chọn nhiều hoặc một, tùy cấu hình.
+Category (Danh mục)
+Người dùng chọn giá trị có sẵn từ danh sách dropdown.
+Danh sách này do quản trị viên cấu hình từ trước.
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Lưu ý: chỉ Admin mới có thể xem nhật ký hoạt động của toàn app. 
+Ứng dụng đăng ký nghỉ phép – work from home
+Mục đích: quản lý các đơn xin nghỉ phép của nhân viên trong công ty
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng đăng ký nghỉ phép – work from home -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong, ta chọn Lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt  để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng đăng ký nghỉ phép – work from home -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Trạng thái duyệt hiển thị quy trình duyệt tiếp theo của phiếu
+Người duyệt tiếp theo cũng nhận được thông báo tương tự.
+Sau khi quy trình hoàn tất, phiếu sẽ ở trạng thái hoàn thành. 
+Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng văn phòng phẩm
+Chức năng Văn phòng phẩm giúp quản lý, đăng ký và theo dõi việc cấp phát các loại văn phòng phẩm trong tổ chức, bao gồm tạo yêu cầu, phê duyệt và thống kê sử dụng.
+Dữ liệu
+Thêm mới Văn phòng phẩm
+Mở ứng dụng Văn phòng phẩm trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị thêm văn phòng phẩm.
+Sau khi form hiển thị điền đầy đủ thông tin và danh sách văn phòng phẩm nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu Văn phòng phẩm
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu Văn phòng phẩm
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: HOD phòng ban của người tạo phiếu
+Bước 2: HOD phòng Nhân sự
+Nếu yêu cầu Văn phòng phẩm cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng đăng ký xe
+Chức năng Đăng ký xe giúp nhân viên đăng ký sử dụng xe của công ty cho công tác, hội họp hoặc các mục đích công việc khác, đồng thời hỗ trợ bộ phận điều phối quản lý lịch xe hiệu quả.
+Dữ liệu
+Thêm mới Đăng ký xe
+Mở ứng dụng Đăng ký xe trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị thêm Đăng ký xe.
+Sau khi form hiển thị điền đầy đủ thông tin ta nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu Đăng ký xe
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu Đăng ký xe
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: HOD phòng ban của người tạo phiếu
+Bước 2: HOD phòng Hành chính
+Nếu yêu cầu Đăng ký xe cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng yêu cầu Đào tạo
+Dùng để nhân viên hoặc bộ phận gửi đề xuất tổ chức một khóa/buổi đào tạo, bao gồm thông tin nội dung, thời gian, địa điểm và đối tượng tham gia, để cấp quản lý xem xét và phê duyệt.
+Dữ liệu
+Thêm mới Y.C Đào tạo
+Mở ứng dụng Y.C Đào tạo trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị thêm Y.C Đào tạo.
+Sau khi form hiển thị điền đầy đủ thông tin ta nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu Y.C Đào tạo
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu Y.C Đào tạo
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: Leader phòng ban của người tạo phiếu
+Bước 2: HOD phòng ban của người tạo phiếu
+Nếu yêu cầu Y.C Đào tạo cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng đề nghị Đào tạo
+Chức năng ĐN. Đào tạo dùng để lập, quản lý và đăng ký tham gia các khóa đào tạo trong công ty.
+Dữ liệu
+Thêm mới ĐN. Đào tạo
+Mở ứng dụng ĐN. Đào tạo trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị thêm ĐN. Đào tạo.
+Sau khi form hiển thị điền đầy đủ thông tin ta nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu ĐN. Đào tạo
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu ĐN. Đào tạo
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: Leader phòng ban của người tạo phiếu
+Bước 2: HOD phòng ban của người tạo phiếu
+Nếu yêu cầu ĐN. Đào tạo cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng đăng ký phòng họp
+Chức năng Đăng ký phòng họp cho phép nhân viên đặt phòng phục vụ các buổi họp nội bộ hoặc tiếp khách, giúp quản lý tránh trùng lịch và tối ưu sử dụng phòng.
+Dữ liệu
+Thêm mới Đăng ký phòng họp
+Mở ứng dụng Đăng ký phòng họp trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị thêm Đăng ký phòng họp.
+Sau khi form hiển thị điền đầy đủ thông tin ta nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu Đăng ký phòng họp
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu Đăng ký phòng họp
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: Leader phòng ban của người tạo phiếu
+Bước 2: HOD phòng ban của người tạo phiếu
+Nếu yêu cầu Đăng ký phòng họp cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng photocopy
+Chức năng Photocopy giúp người dùng tạo yêu cầu in ấn, photo tài liệu và theo dõi trạng thái xử lý yêu cầu một cách thuận tiện.
+Dữ liệu
+Thêm mới Photocopy
+Mở ứng dụng Photocopy trong mục Hành chính nhân sự, sau đó nhấn nút Thêm mới dữ liệu màn hình sẽ hiện thị form để nhập thông tin đề nghị photo tài liệu.
+Sau khi form hiển thị điền đầy đủ thông tin và tài liệu cần photo nhấn Lưu nháp để lưu lại dữ liệu và có thể chỉnh sửa lại hoặc nhấn Gửi duyệt để gửi yêu cầu đến bộ phận phụ trách.
+Sau khi thêm mới phiếu được hiển thị trong danh sách
+Để gửi duyệt khi phiếu đang ở trạng thái bản nháp ta nhấn vào mã phiếu và chọn Gửi duyệt, sau khi form gửi duyệt hiện lên ta nhập thông tin và nhấn gửi duyệt
+Chỉnh sửa yêu cầu Photocopy
+Để chỉnh sửa thông tin yêu cầu, tìm đến cột Hiệu chỉnh, tại dòng yêu cầu muốn sửa, nhấn vào biểu tượng bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên, thực hiện thay đổi và nhấn Lưu thay đổi để cập nhật hoặc Gửi duyệt.
+Xem chi tiết
+Để xem chi tiết một dữ liệu ứng dụng ta nhấn vào Mã phiếu để xem chi tiết.
+Thêm tệp đính kèm
+Chức năng thêm tệp đính kèm dùng để thêm tệp khi đang trong quy trình duyệt. Để Thêm tệp đính kèm cho dữ liệu khi đang duyệt nhấn vào biếu tượng bánh răng ở cột Hiệu chỉnh của dòng dữ liệu muốn Thêm và chọn Thêm tệp đính kèm.
+Lưu ý: Chức năng thêm tệp đính kèm chỉ có khi người tạo ứng dụng bật lên.
+Sau khi form Thêm tệp đính kèm hiển thị ta chọn tải tệp lên và nhấn xác nhận để lưu tệp
+Nếu muốn Xóa tệp ta nhấn vào nút Xóa ở tệp muốn xóa để xóa tệp khỏi dữ liệu. Ta không thể xóa tệp của người khác đính kèm vào
+Xóa dữ liệu phiếu
+Để xóa một hoặc nhiều dòng dữ liệu ứng dụng (Phiếu) ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phiếu khỏi hệ thống.
+Lưu ý: Ta không thể xóa phiếu nếu như phiếu đó đã và đang thực hiện quy trình duyệt.
+Duyệt yêu cầu Photocopy
+Khi một yêu cầu Photocopy được gửi lên, hệ thống sẽ chuyển đến người phê duyệt theo quy trình đã cấu hình 
+Bước 1: HOD phòng ban của người tạo phiếu
+Bước 2: HOD phòng Nhân sự
+Nếu yêu cầu Photocopy cần phê duyệt, người có quyền duyệt sẽ vào màn hình danh sách, nhấn mã phiếu chọn Yêu cầu thay đổi hoặc nhấn Duyệt hoặc Từ chối kèm lý do.
+Sau khi form xác nhận hiển thị chọn Đồng ý để xác nhận duyêt cầu duyệt hoặc Hủy để đống form.
+Lịch sửa phê duyệt
+Để xem lịch sử phê duyệt của ứng dụng ta chọn Xem lịch sử xử lý ở cột hiệu chỉnh. 
+Nhật ký hoạt động
+Để xem nhật ký hoạt động của ứng dụng ta chọn tab Nhật ký hoạt động. Ở đây sẽ hiện thị toàn bột hoạt động của ứng dụng.
+Ứng dụng đề nghị xuất kho
+Mục đích: quản lý các phiếu đề nghị xuất kho của công ty
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng đề nghị xuất kho -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Trong trường hợp người dùng muốn bổ sung thêm các sản phẩm, kho vào phiếu, vui lòng đăng nhập vào role có quyền quản lý danh mục -> Tìm đến danh mục muốn chỉnh sửa, tại cột hiệu chỉnh của dòng đó -> Chọn quản lý dữ liệu:
+Giao diện quản lý sẽ hiển thị danh sách sản phẩm, tại đây ta có thể thêm, sửa, xoá sản phẩm:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng đề nghị xuất kho -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết bằng cách nhấn vào mã phiếu. 
+Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng đề nghị nhập kho
+Mục đích: quản lý các phiếu đề nghị nhập kho của công ty
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng đề nghị nhập kho -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Trong trường hợp người dùng muốn bổ sung thêm các sản phẩm, kho vào phiếu, vui lòng đăng nhập vào role có quyền quản lý danh mục -> Tìm đến danh mục muốn chỉnh sửa, tại cột hiệu chỉnh của dòng đó -> Chọn quản lý dữ liệu:
+Giao diện quản lý sẽ hiển thị danh sách sản phẩm, tại đây ta có thể thêm, sửa, xoá sản phẩm:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng đề nghị nhập kho -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+ 
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+ Người gửi sẽ nhận được thông báo như trên
+ Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. 
+Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng báo hỏng
+Mục đích: quản lý các phiếu báo hỏng tài sản của công ty
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng báo hỏng -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng báo hỏng -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng IT help desk
+Mục đích: quản lý các phiếu yêu cầu hỗ trợ từ IT help desk của công ty
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng IT help desk -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng IT help desk -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng tạm ứng
+Mục đích: quản lý các phiếu yêu cầu tạm ứng của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng tạm ứng -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng tạm ứng -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng thanh toán
+Mục đích: quản lý các phiếu yêu cầu thanh toán của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng thanh toán -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng thanh toán -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng thanh toán tạm ứng
+Mục đích: quản lý các phiếu yêu cầu thanh toán tạm ứng của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng thanh toán tạm ứng -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng thanh toán tạm ứng -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. 
+Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng nghiên cứu (R&D)
+Mục đích: quản lý các phiếu đăng ký nghiên cứu của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng đăng ký nghiên cứu -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng đăng ký nghiên cứu -> Chọn vào phiếu được gửi lên Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng phiếu yêu cầu dịch vụ
+Mục đích: quản lý các phiếu yêu cầu dịch vụ của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng yêu cầu dịch vụ -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Trong trường hợp người dùng muốn bổ sung thêm loại dịch vụ yêu cầu, vui lòng đăng nhập vào role có quyền quản lý danh mục -> Tìm đến danh mục muốn chỉnh sửa, tại cột hiệu chỉnh của dòng đó -> Chọn quản lý dữ liệu:
+Giao diện quản lý sẽ hiển thị danh sách sản phẩm, tại đây ta có thể thêm, sửa, xoá sản phẩm:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng yêu cầu dịch vụ -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng thưởng nóng
+Mục đích: quản lý các phiếu yêu cầu thưởng nóng của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng thưởng nóng -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng thưởng nóng -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu. Nếu còn trong quy trình, phiếu sẽ được gửi đến người duyệt tiếp theo đến khi hết quy trình.
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.
+Ứng dụng kế hoạch công tác
+Mục đích: quản lý các phiếu kế hoạch công tác của nhân viên
+Quy trình thực hiện:
+Người dùng có vai trò nhân viên đăng nhập vào hệ thống và tìm đến ứng dụng kế hoạch công tác -> Chọn thêm mới dữ liệu trên giao diện
+Sau khi nhấn vào thêm mới, form nhập dữ liệu sẽ hiển thị trên giao diện, ta tiến hành nhập nội dung vào các trường dữ liệu:
+Sau khi thêm xong toàn bộ, ta chọn lưu nháp nếu còn cần chỉnh sửa thêm hoặc chọn Gửi duyệt để thêm phiếu và gửi đi duyệt
+Nếu chọn lưu nháp, trạng thái phiếu sẽ là Bản nháp, để gửi duyệt, ta chọn Ký duyệt -> Gửi duyệt.
+Trong quá trình duyệt phiếu, ta có thể bổ sung thêm file đính kèm vào phiếu nếu ứng dụng có mở chức năng này. Để chèn thêm file, ta chọn Thêm tệp đính kèm tại cột hiệu chỉnh của phiếu:
+Form bổ sung file sẽ hiển thị trên giao diện, ta tiến hành thêm tệp đính kèm và mô tả rồi nhấn xác nhận, file được thêm sẽ hiển thị danh sách như hình dưới:
+Phiếu sau khi tạo thành công sẽ được gửi duyệt theo quy trình đã được set up từ trước. Người dùng có vai trò duyệt trong quy trình sẽ nhận được thông báo trong hệ thống và thông báo từ mail
+Ở vai trò người gửi sẽ nhận được thông báo như trên
+Ở vai trò người duyệt cũng sẽ nhận được thông báo như trên
+Người dùng có vai trò duyệt đăng nhập vào hệ thống, tìm đến ứng dụng kế hoạch công tác -> Chọn vào phiếu được gửi lên -> Click vào mã phiếu để để thực hiện duyệt phiếu.
+Người duyệt lựa chọn và ký duyệt phiếu.
+Phiếu sau khi được duyệt sẽ hiển thị trạng thái và thông báo về cho người tạo phiếu
+Phiếu sau khi được phê duyệt sẽ hiển thị ở lịch sử phê duyệt
+Người gửi sẽ nhận được thông báo như trên
+Phiếu sau khi hoàn thành người dùng có thể xem chi tiết tại chức năng Xem chi tiết ở hiệu chỉnh hoặc icon mắt ở đầu cột mã phiếu. Ngoài ra người dùng cũng có thể xem lịch sử phê duyệt các phiếu của mình trong app ở cột hiệu chỉnh mục Lịch sử phê duyệt.

@@ -1,0 +1,14 @@
+Kế toán tổng
+Nhật ký chung
+Chức năng Nhật ký chung dùng để ghi nhận, theo dõi và quản lý toàn bộ các nghiệp vụ kế toán phát sinh trong kỳ kế toán. Đây là sổ nhật ký tổng hợp, phản ánh toàn bộ bút toán ghi Nợ – Có của các tài khoản kế toán theo thời gian phát sinh, giúp đảm bảo số liệu kế toán được ghi chép đầy đủ, chính xác và nhất quán.
+Thêm mới 
+Để thêm mới nhật ký chung ta nhấn vào nút thêm mới, sau khi form hiện ra ta Nhập các thông tin cần thiết: số chứng từ, ngày chứng từ, nội dung, tài khoản nợ/có, số tiền, v.v.. và nhập chi tiết nhật ký chung bên dưới.
+Sau nhập đủ thông tin cần thiết ta nhấn Lưu để lưu dữ liệu vào hệ thống.
+Chỉnh sửa
+Để xem và chỉnh sửa nhật ký chung ta nhấn vào số chứng từ của nhật ký muốn chỉnh sửa. 
+Khi giao diện chỉnh sửa hiển thị ta chỉnh sửa những dữ liệu cần thiết sau đó nhấn Lưu để cập nhật dữ liệu vào hệ thống.
+Xuất excel
+Muốn xuất tất cả nhật ký chung thành file excel ta nhấn nút Xuất excel. 
+Xem thông tin sổ cái
+Để xem thông tin sổ cái ta chọn tab Thông tin sổ cái.
+Để xem chi tiết từng sổ cái ta nhấn vào số chứng từ của sổ cái đó.

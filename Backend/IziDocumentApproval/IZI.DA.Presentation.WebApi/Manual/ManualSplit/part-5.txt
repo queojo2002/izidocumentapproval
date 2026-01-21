@@ -1,0 +1,108 @@
+Quản lý tài liệu
+Văn bản đi
+Chức năng Văn bản đi dùng để quản lý tất cả các văn bản phát hành ra ngoài. Giúp người dùng kiểm soát tiến trình xử lý văn bản, đảm bảo minh bạch.
+Thêm mới văn bản đi
+Muốn tạo mới một văn bản đi, người dùng nhấn nút Thêm mới trên thanh công cụ.Khi đó, hệ thống sẽ hiển thị form nhập thông tin văn bản bao gồm:
+Số tham chiếu
+Tên văn bản
+Ngày văn bản
+Ngày đến 
+File đính kèm
+Người duyệt hoặc phòng ban nhận,…
+Sau khi nhập đầy đủ thông tin, người dùng nhấn nút Lưu để lưu dữ liệu vào hệ thống.
+Lưu ý: 
+Người liên quan: Những người nằm trong mục người liên quan thì chỉ có quyền xem nhưng không có quyền chỉnh sửa.
+Chỉnh sửa văn bản đi 
+Để chỉnh sửa thông tin một văn bản, ta tìm đến cột Hiệu chỉnh, tại dòng của văn bản đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin văn bản hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập, hoặc nhấn Hủy để hủy thao tác.
+Xem chi tiết tài liệu
+Để xem chi tiết ta nhấn vào số tham chiếu của văn bản đó. Form thông tin chi tiết hiển thị. 
+Chuyển tiếp văn bản đi
+Ta có thể chuyển tiếp văn bản đó đến các người khác, và người được chuyển tiếp cũng có thể xem, chuyển tiếp và tạo công việc cho văn bản đó.
+Để chuyển tiếp văn bản nội bộ ta nhấn vào số tham chiếu của văn bản đó và chọn Chuyển tiếp.
+Sau khi form hiện ra ta chọn thông tin người được chuyển tiếp và Chuyển tiếp để chuyển đến người cần thiết.
+Xóa văn bản đi
+Ta có thể xóa một hoặc nhiều văn bản bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các văn bản.
+Tìm kiếm 
+Để tìm kiếm văn bản đi ta nhấn nút Tìm kiếm ở trên đầu danh sách văn bản và nhập các điều kiện tìm kiếm sau đó nhấn Tìm kiếm.
+Danh sách sẽ hiện ra những văn bản phù hợp với điều kiện đã tìm kiếm.
+Văn bản đến
+Chức năng Văn bản đến dùng để quản lý tất cả các văn bản đến. Theo dõi trạng thái xử lý của từng văn bản. Giúp người dùng kiểm soát tiến trình xử lý văn bản, đảm bảo minh bạch và đúng quy trình.
+Thêm mới văn bản đến
+Muốn tạo mới một văn bản đến, người dùng nhấn nút Thêm mới trên thanh công cụ.Khi đó, hệ thống sẽ hiển thị form nhập thông tin văn bản bao gồm:
+Số tham chiếu
+Tên văn bản
+Ngày văn bản
+Ngày đến 
+File đính kèm
+Người duyệt hoặc phòng ban nhận,…
+Sau khi nhập đầy đủ thông tin, người dùng nhấn nút Lưu để lưu dữ liệu vào hệ thống.
+Lưu ý: 
+Người liên quan: Những người nằm trong mục người liên thì chỉ có quyền xem nhưng không có quyền chỉnh sửa.
+Người xử lý: Những người nằm trong mục người xử lý thì có quyền xem và chỉnh sửa văn bản.
+Nếu vừa là người xử lý vừa là người liên quan thì người đó có quyền xem và chỉnh sửa văn bản.
+Chỉnh sửa văn bản đến 
+Để chỉnh sửa thông tin một văn bản, ta tìm đến cột Hiệu chỉnh, tại dòng của văn bản đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin văn bản hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập, hoặc nhấn Hủy để hủy thao tác.
+Xem chi tiết tài liệu
+Để xem chi tiết ta nhấn vào số tham chiếu của văn bản đó. Form thông tin chi tiết hiển thị. 
+Chuyển tiếp văn bản đến
+Ta có thể chuyển tiếp văn bản đó đến các người khác, và người được chuyển tiếp cũng có thể xem, chuyển tiếp và tạo công việc cho văn bản đó.
+Để chuyển tiếp văn bản nội bộ ta nhấn vào số tham chiếu của văn bản đó và chọn Chuyển tiếp.
+Sau khi form hiện ra ta chọn thông tin người được chuyển tiếp và Chuyển tiếp để chuyển đến người cần thiết.235527141085
+Xóa văn bản đến
+Ta có thể xóa một hoặc nhiều văn bản bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các văn bản.
+Lưu ý: Ta không thể xóa khi văn bản đã được gửi duyệt, chỉ có thể xóa khi văn bản đó ở trạng thái bản nháp.
+Tìm kiếm 
+Để tìm kiếm văn bản đến ta nhấn nút Tìm kiếm ở trên đầu danh sách văn bản và nhập các điều kiện tìm kiếm sau đó nhấn Tìm kiếm.
+Danh sách sẽ hiện ra những văn bản phù hợp với điều kiện đã tìm kiếm.
+Tự động nhận văn bản đến từ email
+Hệ thống hỗ trợ chức năng tự động tạo Văn bản đến từ hộp thư email, giúp người dùng không cần nhập thủ công các văn bản được gửi qua email nội bộ hoặc từ bên ngoài.
+Nguyên lý hoạt động
+Hệ thống có một tiến trình chạy ngầm thực hiện định kỳ 
+Tiến trình này sẽ kết nối đến hộp thư email được cấu hình sẵn 
+Sau đó, hệ thống quét các email mới trong hộp thư đến và lọc email theo các từ khóa được định nghĩa trong danh mục KeyWord ở phần Quản lý danh mục.
+Với các email thỏa điều kiện, hệ thống tự động tạo mới một Văn bản đến tương ứng, kèm theo các thông tin sau:
+Tên văn bản: lấy từ chủ đề (Subject) của email.
+Ngày đến: lấy theo ngày nhận email.
+File đính kèm: tự động tải lên từ file đính kèm trong email.
+Thông tin liên hệ: lấy từ địa chỉ email người gửi.
+Mô tả: lấy từ phần nội dung email.
+Lợi ích
+Giảm thời gian nhập liệu thủ công.
+Đảm bảo văn bản điện tử được lưu trữ và xử lý tập trung, đồng bộ với quy trình xử lý văn bản đến.
+Hạn chế thất lạc hoặc bỏ sót các công văn gửi qua email.
+Văn bản nội bộ
+Chức năng Văn bản nội bộ dùng để quản lý các văn bản được lưu hành trong nội bộ doanh nghiệp, không gửi ra bên ngoài.Tại đây, người dùng có thể tạo mới, chỉnh sửa, xóa của từng văn bản nội bộ.
+Thêm mới văn bản nội bộ
+Muốn tạo mới một văn bản nội bộ, người dùng nhấn nút Thêm mới trên thanh công cụ.Khi đó, hệ thống sẽ hiển thị form nhập thông tin văn bản bao gồm:
+Số tham chiếu
+Tên văn bản
+Ngày văn bản
+Ngày đến 
+File đính kèm
+Người duyệt hoặc phòng ban nhận,…
+Sau khi nhập đầy đủ thông tin, người dùng nhấn nút Lưu để lưu dữ liệu vào hệ thống.
+Lưu ý: 
+Người liên quan: Những người nằm trong mục người liên thì chỉ có quyền xem nhưng không có quyền chỉnh sửa.
+Người xử lý: Những người nằm trong mục người xử lý thì có quyền xem và chỉnh sửa văn bản.
+Nếu vừa là người xử lý vừa là người liên quan thì người đó có quyền xem và chỉnh sửa văn bản.
+Chỉnh sửa văn bản nội bộ 
+Để chỉnh sửa thông tin một văn bản, ta tìm đến cột Hiệu chỉnh, tại dòng của văn bản đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin văn bản hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập, hoặc nhấn Hủy để hủy thao tác.
+Xem chi tiết và liên kết tài liệu
+Để xem chi tiết ta nhấn vào số tham chiếu của văn bản đó. Form thông tin chi tiết hiển thị. 
+Tạo công việc cho văn bản nội bộ
+Văn bản sau khi được duyệt thành công ta có thể tạo công việc cho văn bản đó và có thể tạo nhiều dự án công việc cho một văn bản nội bộ.
+Để Tạo công việc ta nhấn vào số tham chiếu của văn bản và nhấn nút Tạo công việc
+Sau khi form hiện ra nhập các thông tin cần thiết sau đó nhấn xác nhận thêm mới để tạo công việc. Dự án công việc được tạo sẽ nằm ở phần Quản lý công việc.
+Chuyển tiếp văn bản nội bộ
+Ta có thể chuyển tiếp văn bản đó đến các người khác, và người được chuyển tiếp cũng có thể xem, chuyển tiếp và tạo công việc cho văn bản đó.
+Để chuyển tiếp văn bản nội bộ ta nhấn vào số tham chiếu của văn bản đó và chọn Chuyển tiếp.
+Sau khi form hiện ra ta chọn thông tin người được chuyển tiếp và Chuyển tiếp để chuyển đến người cần thiết.
+Xóa văn bản nội bộ
+Ta có thể xóa một hoặc nhiều văn bản bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các văn bản.
+Lưu ý: Ta không thể xóa khi văn bản đã được gửi duyệt, chỉ có thể xóa khi văn bản đó ở trạng thái bản nháp.
+Tìm kiếm 
+Để tìm kiếm văn bản nội bộ ta nhấn nút Tìm kiếm ở trên đầu danh sách văn bản và nhập các điều kiện tìm kiếm sau đó nhấn Tìm kiếm.
+Danh sách sẽ hiện ra những văn bản phù hợp với điều kiện đã tìm kiếm.

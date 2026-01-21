@@ -1,0 +1,122 @@
+Kế toán 200
+Cân đối phát sinh
+Chức năng Cân đối phát sinh dùng để tổng hợp và kiểm tra số liệu kế toán phát sinh trong kỳ, dựa trên dữ liệu được ghi nhận từ các sổ chi tiết khác. Giúp kế toán đối chiếu số dư, đảm bảo cân bằng giữa Nợ – Có, đồng thời phát hiện sai lệch hoặc chênh lệch số liệu giữa các tài khoản.
+Thêm mới cân đối phát sinh
+Để thêm mới cân đối phát sinh ta nhấn nút Thêm mới ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta nhập thông tin cân đối phát sinh muốn xử lý. Sau khi nhập xong thông tin ta nhấn Xử lý để hiện kết quả thống kê theo điều kiện đã chọn. Tiếp theo nhấn Lưu để thêm mới cân đối phát sinh.
+Chỉnh sửa cân đối phát sinh
+Để xem và chỉnh sửa cân đối phát sinh ta nhấn vào số chứng từ của cân đối phát sinh muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn
+Nút Xử lý để hiện kết quả mới
+Nút lưu để cập nhật dữ liệu 
+Nút Xuất excel để xuất file excel của cân đối phát sinh đó
+Nút Xuất báo cáo tổng hợp để xuất file chứa tất cả loại báo cáo theo điều kiện lọc hiện tại.
+Xóa cân đối phát sinh
+Để xóa một hoặc nhiều dòng cân đối phát sinh ta tích chọn vào các dòng muốn xóa và nhấn nút Xóa…mục để xóa các cân đối phát sinh ra khỏi hệ thống.
+Cân đối kế toán
+Bảng cân đối kế toán
+Chức năng Cân đối kế toán dùng để tổng hợp, theo dõi và lập Bảng cân đối kế toán theo từng khoản thời gian tài chính của doanh nghiệp. Hệ thống cho phép người dùng tạo, lưu trữ và quản lý nhiều phiên bản bảng cân đối khác nhau.
+Thêm mới cân đối kế toán
+Để thêm mới cân đối kế toán ta nhấn nút Thêm mới ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta nhập thông tin cân đối kế toán muốn xử lý. Sau khi nhập xong thông tin ta nhấn Xử lý để hiện kết quả thống kê theo điều kiện đã chọn. Tiếp theo nhấn Lưu để thêm mới cân đối kế toán.
+Chỉnh sửa cân đối kế toán
+Để xem và chỉnh sửa cân đối kế toán ta nhấn vào số chứng từ của cân đối kế toán muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn
+Nút Xử lý để hiện kết quả mới
+Nút lưu để cập nhật dữ liệu 
+Nút Xuất excel để xuất file excel của cân đối phát sinh đó
+Nút Xuất báo cáo tổng hợp để xuất file chứa tất cả loại báo cáo theo điều kiện lọc hiện tại.
+Ngoài ra ở cột mã thuyết minh ta có thể xem nội dung của mã thuyết minh khi nhấn vào mã thuyêt minh đó.
+Xóa cân đối kế toán
+Để xóa một hoặc nhiều dòng cân đối kế toán ta tích chọn vào các dòng muốn xóa và nhấn nút Xóa…mục để xóa các cân đối kế toán ra khỏi hệ thống.
+Mẫu bảng cân đối kế toán
+Chức năng Mẫu bảng cân đối kế toán cho phép người dùng quản lý các mẫu biểu báo cáo tài chính chuẩn, theo quy định của Bộ Tài chính (ví dụ: Mẫu B01b-DNN, B01a-DN…). Các mẫu này sẽ được sử dụng làm cơ sở để tạo mới bảng cân đối kế toán cho từng năm tài chính.
+Thêm mới mẫu cân đối kế toán
+Để thêm mới cân đối kế toán ta nhấn nút Thêm mới ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta chọn mẫu muốn tạo bản sao và nhấn xác nhận để tạo mẫu bản sao mới.
+Chỉnh sửa mẫu cân đối kế toán
+Để xem và chỉnh sửa mẫu cân đối kế toán ta nhấn vào tên mẫu cân đối kế toán muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn Lưu để cập nhật mẫu.
+Lưu ý: Ta không thể chỉnh sửa những mẫu đang là mẫu mặc định (có tích ở cột mặc định)
+Xóa mẫu cân đối kế toán
+Để xóa mẫu cân đối kế toán ta nhấn nút Xóa tại mẫu muốn xóa.
+Lưu chuyển tiền tệ
+Bảng lưu chuyển tiền tệ
+Chức năng Lưu chuyển tiền tệ dùng để tổng hợp và báo cáo dòng tiền vào – ra của doanh nghiệp trong một kỳ kế toán (thường là theo năm). Báo cáo này giúp doanh nghiệp đánh giá khả năng tạo tiền, sử dụng tiền và tính thanh khoản của mình.
+Thêm mới lưu chuyển tiền tệ
+Để thêm lưu chuyển tiền tệ ta nhấn nút Thêm ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta nhập thông tin lưu chuyển tiền tệ muốn xử lý. Sau khi nhập xong thông tin ta nhấn Xử lý để hiện kết quả thống kê theo điều kiện đã chọn. Tiếp theo nhấn Lưu để thêm lưu chuyển tiền tệ
+Chỉnh sửa lưu chuyển tiền tệ 
+Để xem và chỉnh sửa cân đối kế toán ta nhấn vào số chứng từ của cân đối kế toán muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn
+Nút Xử lý để hiện kết quả mới
+Nút lưu để cập nhật dữ liệu 
+Nút Xuất excel để xuất file excel của cân đối phát sinh đó
+Ngoài ra ở cột mã thuyết minh ta có thể xem nội dung của mã thuyết minh khi nhấn vào mã thuyêt minh đó.
+Xóa lưu chuyển tiền tệ
+Để xóa một hoặc nhiều dòng lưu chuyển tiền tệ ta tích chọn vào các dòng muốn xóa và nhấn nút Xóa…mục để xóa các lưu chuyển tiền tệ ra khỏi hệ thống.
+Mẫu báo cáo lưu chuyển tiền tệ
+Chức năng Mẫu báo cáo lưu chuyển tiền tệ cho phép người dùng quản lý các mẫu biểu báo cáo chuẩn, theo quy định của Bộ Tài chính (ví dụ: Mẫu B01b-DNN, B01a-DN…). Các mẫu này sẽ được sử dụng làm cơ sở để tạo mới báo cáo lưu chuyển tiền tệ cho từng năm tài chính.
+Thêm mới mẫu báo cáo lưu chuyển tiền tệ
+Để thêm mới báo cáo lưu chuyển tiền tệ ta nhấn nút Thêm mới ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta chọn mẫu muốn tạo bản sao và nhấn xác nhận để tạo mẫu bản sao mới.
+Chỉnh sửa mẫu báo cáo lưu chuyển tiền tệ
+Để xem và chỉnh sửa mẫu báo cáo lưu chuyển tiền tệ ta nhấn vào tên mẫu báo cáo lưu chuyển tiền tệ muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn Lưu thay đổi để cập nhật mẫu.
+Lưu ý: Ta không thể chỉnh sửa những mẫu đang là mẫu mặc định (có tích ở cột mặc định)
+Xóa mẫu báo cáo lưu chuyển tiền tệ
+Để xóa mẫu báo cáo lưu chuyển tiền tệ ta nhấn nút Xóa tại mẫu muốn xóa.
+Kết quả kinh doanh
+Bảng kết quả kinh doanh
+Chức năng kết quả kinh doanh (KQKD) dùng để lập, theo dõi và quản lý các báo cáo kết quả hoạt động kinh doanh theo năm giúp người dùng tổng hợp doanh thu, chi phí và lợi nhuận của doanh nghiệp.
+Thêm mới kết quả kinh doanh
+Để thêm kết quả kinh doanh ta nhấn nút Thêm ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta nhập thông tin kết quả kinh doanh muốn xử lý. Sau khi nhập xong thông tin ta nhấn Xử lý để hiện kết quả thống kê theo điều kiện đã chọn. Tiếp theo nhấn Lưu để thêm kết quả kinh doanh
+Chỉnh sửa kết quả kinh doanh 
+Để xem và chỉnh sửa cân đối kế toán ta nhấn vào số chứng từ của cân đối kế toán muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn
+Nút Xử lý để hiện kết quả mới
+Nút lưu để cập nhật dữ liệu 
+Nút Xuất excel để xuất file excel của cân đối phát sinh đó
+Ngoài ra ở cột mã thuyết minh ta có thể xem nội dung của mã thuyết minh khi nhấn vào mã thuyêt minh đó.
+Xóa kết quả kinh doanh
+Để xóa một hoặc nhiều dòng kết quả kinh doanh ta tích chọn vào các dòng muốn xóa và nhấn nút Xóa…mục để xóa các kết quả kinh doanh ra khỏi hệ thống.
+Mẫu báo cáo kết quả kinh doanh
+Chức năng Mẫu báo cáo kết quả kinh doanh cho phép người dùng quản lý các mẫu biểu báo cáo chuẩn, theo quy định của Bộ Tài chính (ví dụ: Mẫu B01b-DNN, B01a-DN…). Các mẫu này sẽ được sử dụng làm cơ sở để tạo mới báo cáo kết quả kinh doanh cho từng năm tài chính.
+Thêm mới mẫu báo cáo kết quả kinh doanh
+Để thêm mới báo cáo kết quả kinh doanh ta nhấn nút Thêm ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta chọn mẫu muốn tạo bản sao và nhấn xác nhận để tạo mẫu bản sao mới.
+Chỉnh sửa mẫu báo cáo kết quả kinh doanh
+Để xem và chỉnh sửa mẫu báo cáo kết quả kinh doanh ta nhấn vào tên mẫu báo cáo kết quả kinh doanh muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn Lưu thay đổi để cập nhật mẫu.
+Lưu ý: Ta không thể chỉnh sửa những mẫu đang là mẫu mặc định (có tích ở cột mặc định)
+Xóa mẫu báo cáo kết quả kinh doanh
+Để xóa mẫu báo cáo kết quả kinh doanh ta nhấn nút Xóa tại mẫu muốn xóa.
+Thuyết minh
+Đây là phần dùng để quản lý các mẫu thuyết minh báo cáo tài chính theo chuẩn Thông tư hoặc các chuẩn kế toán tương đương.
+Thêm mới thuyết minh
+Để thêm mới báo cáo thuyết minh ta nhấn nút Thêm mới ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta chọn mẫu muốn tạo bản sao và nhấn xác nhận để tạo mẫu bản sao mới.
+Chỉnh sửa mẫu thuyết minh
+Để xem và chỉnh sửa mẫu thuyết minh ta nhấn vào tên mẫu thuyết minh muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn Lưu để cập nhật mẫu.
+Lưu ý: Ta không thể chỉnh sửa những mẫu đang là mẫu mặc định (có tích ở cột mặc định)
+Kế hoạch kinh doanh
+Bảng kết quả kinh doanh
+Chức năng “Kế hoạch kinh doanh” giúp doanh nghiệp:
+Lập bản kế hoạch hoạt động sản xuất – kinh doanh cho từng kỳ
+Theo dõi, lưu trữ và quản lý các chứng từ / biểu mẫu kế hoạch.
+Liên kết với các báo cáo tài chính, kế hoạch thực tế và báo cáo phân tích chênh lệch.
+Thêm mới kế hoạch kinh doanh
+Để thêm kế hoạch kinh doanh ta nhấn nút Thêm ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta nhập thông tin kế hoạch kinh doanh muốn xử lý. Sau khi nhập xong thông tin ta nhấn Xử lý để hiện kết quả thống kê theo điều kiện đã chọn. Tiếp theo nhấn Lưu để thêm kế hoạch kinh doanh
+Chỉnh sửa kế hoạch kinh doanh 
+Để xem và chỉnh sửa cân đối kế toán ta nhấn vào số chứng từ của cân đối kế toán muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn
+Nút Xử lý để hiện kết quả mới
+Nút lưu để cập nhật dữ liệu 
+Nút Xuất excel để xuất file excel của cân đối phát sinh đó
+Nút Khóa dữ liệu để không cho người dùng chỉnh sửa dữ liệu của kế hoạch kinh doanh này
+Xóa kế hoạch kinh doanh
+Để xóa một hoặc nhiều dòng kế hoạch kinh doanh ta tích chọn vào các dòng muốn xóa và nhấn nút Xóa…mục để xóa các kế hoạch kinh doanh ra khỏi hệ thống.
+Mẫu kế hoạch kinh doanh
+Chức năng Mẫu kế hoạch kinh doanh cho phép người dùng quản lý các mẫu biểu báo cáo chuẩn, theo quy định của Bộ Tài chính. Các mẫu này sẽ được sử dụng làm cơ sở để tạo mới kế hoạch kinh doanh cho từng năm tài chính.
+Thêm mới mẫu kế hoạch kinh doanh
+Để thêm mới mẫu kế hoạch kinh doanh ta nhấn nút Thêm ở gốc trên trái của bảng.
+Khi giao diện hiện ra ta chọn mẫu muốn tạo bản sao và nhấn Xác nhận để tạo mẫu bản sao mới.
+Chỉnh sửa mẫu kế hoạch kinh doanh
+Để xem và chỉnh sửa mẫu kế hoạch kinh doanh ta nhấn vào tên mẫu kế hoạch kinh doanh muốn chỉnh sửa. Khi form hiển thị ta chỉnh sửa những thông tin cần thiết và nhấn Lưu thay đổi để cập nhật mẫu.
+Lưu ý: Ta không thể chỉnh sửa những mẫu đang là mẫu mặc định (có tích ở cột mặc định)
+Xóa mẫu kế hoạch kinh doanh
+Để xóa mẫu kế hoạch kinh doanh ta nhấn nút Xóa tại mẫu muốn xóa.

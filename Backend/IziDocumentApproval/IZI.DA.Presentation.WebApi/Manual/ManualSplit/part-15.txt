@@ -1,0 +1,4 @@
+Thông báo 
+Chức năng Thông báo giúp người dùng biết được các phiếu cần duyệt. 
+Khi click vào xem thông báo ta có thể biết được một số thông tin chi tiết phiếu và nhấn nút để đi đến phiếu cần duyệt.
+Ngoài ra phần mềm còn gửi thông báo bằng Email đến người duyệt và người gửi duyệt.

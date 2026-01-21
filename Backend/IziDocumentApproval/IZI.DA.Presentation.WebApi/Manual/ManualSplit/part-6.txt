@@ -1,0 +1,31 @@
+Quản lý công việc
+Danh sách công việc
+Chức năng Danh sách công việc hỗ trợ người dùng theo dõi và quản lý tiến độ công việc dưới hai chế độ hiển thị: dạng bảng và dạng Kanban. Người dùng có thể chuyển đổi chế độ hiển thị bằng nút chọn ở góc trên bên trái màn hình.
+Giao diện dạng GRANTT
+Thêm mới công việc
+Muốn thêm mới công việc ta nhấn nút Thêm dự án và màn hình sẽ hiện thị form để nhập thông tin dự án công việc muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Xác nhận thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Giao việc
+Sau khi tạo công việc dự án ta sẽ phân chia và giao công việc cho những người thực hiện. Để thực hiện giao việc ta chọn và công việc cần thực hiện và nhấn nút Giao công việc ở trên đầu bảng danh sách công việc.
+Sau khi form giao việc hiển thị ta nhập đủ các thông tin cần thiết rồi nhấn Xác nhận giao công việc để lưu công việc đã giao hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Công việc sao khi giao sẽ hiển thị là con của công việc dự án.
+Chỉnh sửa công việc
+Để chỉnh sửa công việc ta click chọn công việc cần chỉnh sửa sao đó nhấn nút Chỉnh sửa dự án 
+Sau khi form chỉnh sửa hiện ra ta thực hiện những chỉnh sửa cần thiết sau đó nhấn Cập nhật để lưu thông tin vừa chỉnh sửa hoặc nhấn Hủy để xóa thông tin vừa sửa.
+Xử lý công việc
+Để thực hiện công việc được giao ta chọn vào công việc cần thực hiện và nhấn nút Xử lý.
+Khi form xử lý công việc hiển thị ta cập nhật tiến độ công việc rồi nhấn Xử lý để cập nhật tiến độ công việc hoặc nhấn Kết thúc để kết thúc công việc.
+Giao diện dạng KANBAN
+Thêm mới công việc
+Muốn thêm mới công việc ta nhấn nút Thêm dự án và màn hình sẽ hiện thị form để nhập thông tin dự án công việc muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Xác nhận thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Giao việc
+Sau khi tạo công việc dự án ta sẽ phân chia và giao công việc cho những người thực hiện. Để thực hiện giao việc ta chọn và công việc cần thực hiện và nhấn nút Giao công việc ở trên đầu bảng danh sách công việc.
+Sau khi form giao việc hiển thị ta nhập đủ các thông tin cần thiết rồi nhấn Xác nhận giao công việc để lưu công việc đã giao hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Công việc sau khi giao sẽ hiển thị ở phần Công việc mới
+Chỉnh sửa công việc
+Để chỉnh sửa công việc ta click chọn công việc cần chỉnh sửa sao đó nhấn nút Chỉnh sửa dự án 
+Sau khi form chỉnh sửa hiện ra ta thực hiện những chỉnh sửa cần thiết sau đó nhấn Cập nhật để lưu thông tin vừa chỉnh sửa hoặc nhấn Hủy để xóa thông tin vừa sửa.
+Xử lý công việc
+Để thực hiện công việc được giao ta chọn vào công việc cần thực hiện và nhấn nút Xử lý hoặc kéo công việc đó qua phần Cập nhật.
+Khi form xử lý công việc hiển thị ta cập nhật tiến độ công việc rồi nhấn Xử lý để cập nhật tiến độ công việc hoặc nhấn Kết thúc để kết thúc công việc.

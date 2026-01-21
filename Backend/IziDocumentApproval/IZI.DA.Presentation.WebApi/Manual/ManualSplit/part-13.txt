@@ -1,0 +1,8 @@
+Báo cáo
+Chức năng Báo cáo giúp người dùng theo dõi nhanh các số liệu quan trọng liên quan đến ứng dụng. Hỗ trợ phân tích hiệu quả hoạt động, theo dõi tình hình xử lý dữ liệu. Mỗi Báo cáo chỉ được gắn cho một menu và người dùng sẽ truy cập Báo cáo thông qua cách nhấn vào menu có liên kết với Báo cáo đó.
+Báo cáo loại Dashboard
+ 
+Ta có thể lọc để xem số liệu theo khoản thời gian: Năm, Tháng, Qúy, Từ ngày – Đến ngày. Để lọc ta chọn vào thanh lọc ở phần Bộ lọc thống kê và chọn loại muốn lọc.
+Báo cáo loại Report
+Ta có thể lọc để xem số liệu theo khoản thời gian: Năm, Tháng, Qúy, Từ ngày – Đến ngày. Để lọc ta chọn vào thanh lọc ở phần trên bảng và chọn loại muốn lọc.
+Ta có thể tải dữ liệu về thành file Excel

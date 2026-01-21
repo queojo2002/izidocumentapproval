@@ -1,0 +1,202 @@
+Quản lý ứng dụng
+Quản lý danh mục
+Chức năng Quản lý Danh mục cho phép người quản trị tạo, chỉnh sửa và quản lý các danh mục dữ liệu dùng chung trong hệ thống. Mỗi danh mục đại diện cho một loại dữ liệu được tái sử dụng ở nhiều ứng dụng như: VAT, Tỉnh, đơn vị tiền tệ,… Danh mục sẽ hiển thị như 1 trường dữ liệu dạng sổ xuống khi cấu hình trường dữ liệu cho ứng dụng. 
+Thêm mới danh mục
+Muốn thêm mới danh mục ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin danh mục muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy để hủy thao tác.
+Chỉnh sửa danh mục
+Để chỉnh sửa danh mục, ta tìm đến cột Hiệu chỉnh, tại dòng của danh mục đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật để cập nhật thông tin danh mục hoặc nhấn Hủy để hủy thao tác.
+Lưu ý: Nếu danh mục đã được áp dụng trong hoạt động của hệ thống thì không chỉnh sửa được
+Xóa danh mục
+Để xóa một hoặc nhiều danh mục ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các danh mục khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như danh mục đó đã được sử dụng trong một số hoạt động của hệ thống.
+Quản lý dữ liệu danh mục
+Để quản lý dữ liệu cho danh mục, ta tìm đến cột Hiệu chỉnh, tại dòng của danh mục đó, nhấn vào hình bánh răng và nhấn Quản lý dữ liệu.
+Thêm mới
+Khi form cấu hình hiện lên ta thực hiện thêm mới các trường dữ liệu cần thiết cho danh mục. Sau khi nhập đủ các thông tin thêm mới trường dữ liệu rồi nhấn Thêm mới để lưu hoặc nhấn Hủy để đóng form.
+Nếu muốn chỉnh sửa ta chọn vào biểu tượng chỉnh sửa ở cột hiệu chỉnh của trường dữ liệu muốn chỉnh sửa. Khi giao diện hiển thị ta thực hiện chỉnh sửa cần thiết và nhấn Cập nhật để lưu hoặc Hủy để đóng form như hình minh họa bên dưới.
+Muốn xóa trường dữ liệu ta tích chọn các trường dữ liệu cần xóa và nhấn Xóa…mục để xóa trường dữ liệu trong danh mục như hình minh họa bên dưới.
+Kích hoạt trạng thái hoạt động của danh mục
+Muốn danh mục đó đi vào trạng thái hoạt động ta tích chọn một hoặc nhiều danh mục sau đó nhấn Kích hoạt … mục để chuyển trạng thái thành hoạt động và danh mục đó có thể tham gia vào các hoạt động khác của phần mềm.
+Quản lý ứng dụng
+Chức năng Quản lý ứng dụng cho phép người quản trị tạo, chỉnh sửa và giám sát các ứng dụng trong hệ thống. Với mỗi ứng dụng đại diện cho một quy trình, biểu mẫu, hoặc chức năng nghiệp vụ cụ thể như: phiếu đề xuất, đơn nghỉ phép, hóa đơn...
+Thêm mới ứng dụng
+Muốn thêm mới ứng dụng ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin ứng dụng muốn thêm mới.
+Nếu muốn ứng dụng có thể thực hiện quy trình kiểm duyệt ta bật nút Có áp dụng quy trình không
+Nếu muốn tạo dữ liệu có file đính kèm ta bật nút Có file đính kèm hay không
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Kích hoạt trạng thái hoạt đông Ứng dụng
+Muốn ứng dụng đó đi vào trạng thái hoạt động ta tích chọn một hoặc nhiều ứng dụng sau đó nhấn Kích hoạt … mục để chuyển trạng thái thành hoạt động và ứng dụng đó có thể tham gia vào các hoạt động khác của phần mềm.
+Chỉnh sửa ứng dụng
+Để chỉnh sửa thông tin một ứng dụng, ta tìm đến cột Hiệu chỉnh, tại dòng của ứng dụng đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa ứng dụng.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu để cập nhật thông tin ứng dụng hoặc nhấn Hủy để xóa dữ liệu trong form.
+Lưu ý: Nếu ứng dụng đã được thêm dữ liệu hoặc thực hiện quy trình kiểm duyệt thì không thể chỉnh sửa.
+Cấu hình trường dữ liệu
+Để cấu hình trường dữ liệu cho ứng dụng, ta tìm đến cột Hiệu chỉnh, tại dòng của ứng dụng đó, nhấn vào hình bánh răng và nhấn Cấu hình trường dữ liệu.
+Thêm mới
+Khi form cấu hình hiện lên ta thực hiện thêm mới các trường dữ liệu cần thiết cho ứng dụng. Sau khi nhập đủ các thông tin thêm mới trường dữ liệu rồi nhấn Xác nhận để lưu hoặc nhấn Hủy để đóng form.
+Lưu ý: Nếu ứng dụng đã có dữ liệu hoặc thực hiện quy trình kiểm duyệt thì không thể thực hiện chức năng cấu hình trường dữ liệu
+Danh sách trường dữ liệu
+Chọn danh sách trường dữ liệu để xem các trường dữ liệu đã thêm. 
+Nếu muốn chỉnh sửa ta chọn vào biểu tượng chỉnh sửa ở cột hiệu chỉnh của trường dữ liệu muốn chỉnh sửa. Khi giao diện hiển thị ta thực hiện chỉnh sửa cần thiết và nhấn Xác nhận để lưu hoặc Hủy để đóng form như hình minh họa bên dưới.
+ 
+Muốn xóa trường dữ liệu ta tích chọn các trường dữ liệu cần xóa và nhấn Xóa…mục để xóa trường dữ liệu trong ứng dụng như hình minh họa bên dưới.
+Chia phần
+Khi người quản trị tạo hoặc sửa biểu mẫu động trong một ứng dụng, hệ thống chia việc cấu hình trường dữ liệu thành nhiều phần, mỗi phần phụ trách 1 nhóm thông tin cụ thể. Những trường dữ liệu muốn hiển thị trong form để người dùng nhập cần được chia bỏ vào trong phần.
+Để thêm mới phần ta nhấn vào nút Thêm mới phần, một form thêm mới hiện lên ta điền đủ thông tin yêu cầu rồi nhấn Thêm để thêm phần mới hoặc nhấn Hủy để hủy thao tác như hình bên dưới
+Sau khi thêm phần ta nhấn vào phần đã thêm để thêm trường dữ liệu vào phần bằng cách tích chọn một hoặc nhiều trường dữ liệu muốn hiển thị rồi nhấn nút Thêm.. trường.
+Để xóa trường dữ liệu khổi phần ta tích chọn các trường cần xóa rồi nhấn Xóa…mục.
+Lưu ý về các trường dữ liệu đặc biệt
+Lookup: Lấy dữ liệu từ ứng dụng khác và hiển thị trong ứng dụng hiện tại.
+Chọn một bản ghi từ một ứng dụng khác (dạng “form lồng form”)
+Cần chọn app đích để khi nhập liệu người dùng sẽ chọn 1 hoặc nhiều dòng dữ liệu từ app đích.
+Detail: Cho phép người dùng nhập nhiều dòng dữ liệu con.
+Nhập nhiều dòng dữ liệu chi tiết, mỗi dòng là một bản ghi trong ứng dụng khác
+Cần chọn App đích để lưu dòng dữ liệu, khi nhập liệu mỗi dòng dữ liệu ở trường detail sẽ tự sinh dữ liệu vào App đích.
+Calculate: Tự động tính toán giá trị dựa trên các trường khác
+Tính toán tự động từ các trường khác theo công thức
+Hệ thống hỗ trợ phép toán đơn giản: +, -, *, /
+Ví dụ nhập mã 2 cột muốn tính trong danh sách trường dữ liệu.
+Category: Trường chọn 1 hoặc nhiều từ danh mục có sẵn
+Chọn giá trị từ danh mục hệ thống dạng dropdown được cấu hình trong phần Quản lý danh mục
+List User:
+Chọn một hoặc nhiều người dùng trong hệ thống dưới dạng dropdown
+List Unit: 
+Chọn một hoặc nhiều đơn vị tổ chức dưới dạng dropdown
+Location: 
+Nhập thông tin địa chỉ dưới dạng dropdown tỉnh, phường xã.
+Cấu hình quy trình
+Sau khi tạo một ứng dụng, ta cần thiết lập quy trình xử lý để xác định các bước phê duyệt cho dữ liệu gửi duyệt đó. 
+Để cấu hình quy trình cho ứng dụng, ta tìm đến cột Hiệu chỉnh, tại dòng của ứng dụng đó, nhấn vào hình bánh răng và nhấn Cấu hình quy trình, nếu chưa có mục Cấu hình quy trình ta cần bật nút áp dụng quy trình ở phần Chỉnh sửa ứng dụng.
+Lưu ý: Ta không thể thực hiện các chức năng trong cấu hình quy trình khi ứng dụng đã thực hiện quy trình kiểm duyệt.
+Khi form Cấu hình quy trình hiển thị ta chọn quy trình muốn thực hiện ký duyệt. Sau đó nhấn nút Lưu để lưu quy trình vào ứng dụng hoặc nhấn Hủy để hủy thao tác.
+ Cấu hình phân quyền 
+Chức năng Cấu hình phân quyền để quản trị viên cần phân quyền truy cập ứng dụng cho từng đơn vị và vai trò để đảm bảo chỉ những người phù hợp mới được phép sử dụng ứng dụng.
+Để thực hiện cấu hình phân quyền ta chọn nhấn vào hình bánh răng trong cột Hiệu chỉnh và chọn Cấu hình Phân quyền.
+Khi form giao diện phân quyền hiển thị ta thực hiện chọn phân quyền cho ứng dụng và nhấn Lưu để lưu phân quyền vào hệ thống hoặc nhấn Xóa để xóa dữ liệu trong form hoặc nhấn Làm mới để làm mới dữ liệu.
+Cấu hình sinh dữ liệu
+Chức năng Cấu hình sinh dữ liệu được dùng để tạo ra các dòng dữ liệu tương ứng được lấy từ một hoặc nhiều trường của ứng dụng được cấu hình sinh dữ liệu. Các ứng dụng được sinh dữ liệu cũng cần phải có những trường dữ liệu với kiểu dữ liệu tương ứng. Ứng dụng muốn cấu hình sinh dữ liệu phải có áp dụng quy trình. Khi ứng dụng đã cấu hình sinh dữ liệu thì khi phiếu được gửi đi phải được duyệt và hoàn thành thì ở ứng dụng được sinh dữ liệu sẽ tự sinh một phiếu với một hoặc nhiều trường dữ liệu được chọn.
+Tạo liên kết dữ liệu giữa các App, giúp quy trình xuyên suốt và giảm thao tác thủ công.
+Để thực hiện cấu hình phân quyền ta chọn nhấn vào hình bánh răng trong cột Hiệu chỉnh và chọn Cấu hình sinh dữ liệu.
+Sau khi form cấu hình sinh dữ liệu hiện ra ta nhấn nút Thêm ứng dụng để chọn ứng dụng muốn dinh dữ liệu vào.
+Khi form Thêm mới hiện ra ta chọn ứng dụng để sinh dữ liệu rồi nhấn Xác nhận để thêm ứng dụng hoặc nhấn Hủy để hủy thao tác.
+Tiếp theo ta nhấn vào ứng dụng vừa thêm để ánh xạ dữ liệu. Danh sách bên phải chính là các trường dữ liệu của ứng dụng được sinh dữ liệu.
+Để ánh xạ trường dữ liệu ta nhấn vào nút Ánh xạ ở trường dữ liệu muốn ánh xạ, khi form hiển thị ta chọn trường dữ liệu cần được ánh xạ từ ứng dụng chính.
+Lưu ý:  Muốn ánh xạ được thì 2 trường dữ liệu phải có cùng kiểu dữ liệu với nhau.
+Ví dụ: 
+App A được cấu hình sinh dữ liệu và app B được sinh dữ liệu. 
+App A có trường dữ liệu Họ tên là kiểu Text thì app B cũng phải có trường dữ liệu với kiểu dữ liệu là text nếu app B muốn lấy được dữ liệu từ app A
+Sau khi bản ghi của app A được duyệt thành công thì ở app B sẽ tự sinh một bản ghi với dữ liệu được lấy từ trường Họ tên của app A.
+Sau khi chọn trường dữ liệu muốn ánh xạ ta nhấn nút Xác nhận để lưu hoặc nhấn Hủy để hủy thao tác.
+Xóa ứng dụng 
+Để xóa một hoặc nhiều ứng dụng ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các ứng dụng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như ứng dụng đó đã có thể truy cập được thông qua Menu
+Tìm kiếm ứng dụng
+Để tìm kiếm nhanh một ứng dụng bất kì ta có thể tìm bằng cách nhập tên ứng dụng vào thành tìm kiếm và nhấn vào nút Tìm kiếm để tìm.
+Ứng dụng chi tiết
+Ứng dụng chi tiết cũng tương tự như ứng dụng chính. Ứng dụng chi tiết dùng để hiện thị trong trường dữ liệu dạng chi tiết được cấu hình trong ứng dụng chính.
+Thêm mới ứng dụng
+Muốn thêm mới ứng dụng ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin ứng dụng muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Xác nhận thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Kích hoạt trạng thái hoạt đông Ứng dụng
+Muốn ứng dụng đó đi vào trạng thái hoạt động ta tích chọn một hoặc nhiều ứng dụng sau đó nhấn Kích hoạt … mục để chuyển trạng thái thành hoạt động và ứng dụng đó có thể tham gia vào các hoạt động khác của phần mềm.
+Chỉnh sửa ứng dụng
+Để chỉnh sửa thông tin một ứng dụng, ta tìm đến cột Hiệu chỉnh, tại dòng của ứng dụng đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa ứng dụng.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu để cập nhật thông tin ứng dụng hoặc nhấn Hủy để xóa dữ liệu trong form.
+Lưu ý: Nếu ứng dụng đã được thêm dữ liệu hoặc thực hiện quy trình kiểm duyệt thì không thể chỉnh sửa.
+Cấu hình trường dữ liệu
+Để cấu hình trường dữ liệu cho ứng dụng, ta tìm đến cột Hiệu chỉnh, tại dòng của ứng dụng đó, nhấn vào hình bánh răng và nhấn Cấu hình trường dữ liệu.
+Thêm mới
+Khi form cấu hình hiện lên ta thực hiện thêm mới các trường dữ liệu cần thiết cho ứng dụng. Sau khi nhập đủ các thông tin thêm mới trường dữ liệu rồi nhấn Xác nhận để lưu hoặc nhấn Hủy để đóng form.
+Lưu ý: Nếu ứng dụng đã có dữ liệu hoặc thực hiện quy trình kiểm duyệt thì không thể thực hiện chức năng cấu hình trường dữ liệu
+Danh sách trường dữ liệu
+Chọn danh sách trường dữ liệu để xem các trường dữ liệu đã thêm. 
+Nếu muốn chỉnh sửa ta chọn vào biểu tượng chỉnh sửa ở cột hiệu chỉnh của trường dữ liệu muốn chỉnh sửa. Khi giao diện hiển thị ta thực hiện chỉnh sửa cần thiết và nhấn Xác nhận để lưu hoặc Hủy để đóng form như hình minh họa bên dưới.
+ 
+Muốn xóa trường dữ liệu ta tích chọn các trường dữ liệu cần xóa và nhấn Xóa…mục để xóa trường dữ liệu trong ứng dụng như hình minh họa bên dưới.
+Chia phần
+Khi người quản trị tạo hoặc sửa biểu mẫu động trong một ứng dụng, hệ thống chia việc cấu hình trường dữ liệu thành nhiều phần, mỗi phần phụ trách 1 nhóm thông tin cụ thể. Những trường dữ liệu muốn hiển thị trong form để người dùng nhập cần được chia bỏ vào trong phần.
+Để thêm mới phần ta nhấn vào nút Thêm mới phần, một form thêm mới hiện lên ta điền đủ thông tin yêu cầu rồi nhấn Thêm để thêm phần mới hoặc nhấn Hủy để hủy thao tác như hình bên dưới
+Sau khi thêm phần ta nhấn vào phần đã thêm để thêm trường dữ liệu vào phần bằng cách tích chọn một hoặc nhiều trường dữ liệu muốn hiển thị rồi nhấn nút Thêm.. trường.
+Để xóa trường dữ liệu khổi phần ta tích chọn các trường cần xóa rồi nhấn Xóa…mục.
+Lưu ý về các trường dữ liệu đặc biệt
+Lookup: Lấy dữ liệu từ ứng dụng khác và hiển thị trong ứng dụng hiện tại.
+Chọn một bản ghi từ một ứng dụng khác (dạng “form lồng form”)
+Cần chọn app đích để khi nhập liệu người dùng sẽ chọn 1 hoặc nhiều dòng dữ liệu từ app đích.
+Detail: Cho phép người dùng nhập nhiều dòng dữ liệu con.
+Nhập nhiều dòng dữ liệu chi tiết, mỗi dòng là một bản ghi trong ứng dụng khác
+Cần chọn App đích để lưu dòng dữ liệu, khi nhập liệu mỗi dòng dữ liệu ở trường detail sẽ tự sinh dữ liệu vào App đích.
+Calculate: Tự động tính toán giá trị dựa trên các trường khác
+Tính toán tự động từ các trường khác theo công thức
+Hệ thống hỗ trợ phép toán đơn giản: +, -, *, /
+Ví dụ nhập mã 2 cột muốn tính trong danh sách trường dữ liệu.
+Category: Trường chọn 1 hoặc nhiều từ danh mục có sẵn
+Chọn giá trị từ danh mục hệ thống dạng dropdown được cấu hình trong phần Quản lý danh mục
+List User:
+Chọn một hoặc nhiều người dùng trong hệ thống dưới dạng dropdown
+List Unit: 
+Chọn một hoặc nhiều đơn vị tổ chức dưới dạng dropdown
+Location: 
+Nhập thông tin địa chỉ dưới dạng dropdown tỉnh, phường xã.
+Xóa ứng dụng 
+Để xóa một hoặc nhiều ứng dụng ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các ứng dụng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như ứng dụng đó đã có thể truy cập được thông qua Menu.
+Tìm kiếm ứng dụng
+Để tìm kiếm nhanh một ứng dụng bất kì ta có thể tìm bằng cách nhập tên ứng dụng vào thành tìm kiếm và nhấn vào nút Tìm kiếm để tìm.
+Quản lý menu
+Chức năng Quản lý Menu cho phép quản trị viên tạo và tổ chức các mục menu để liên kết đến các ứng dụng, báo cáo, hoặc đường dẫn tùy chỉnh trong hệ thống. Khi một ứng dụng đã được tạo nếu muốn truy cập được thì ta phải gắn vào menu.
+Khi tạo một menu thì menu đó sẽ tự hiển thị bên phần menu chính của phần mềm.
+Thêm mới menu
+Muốn thêm mới Menu ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin Menu muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Xác nhận để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập.
+Thêm Menu cha
+Nếu không chọn Menu cha thì hệ thống sẽ biết được và lưu Menu đó là Menu cha và sẽ xuất hiện trong mục Chọn menu cha khi thêm mới menu sau này.
+Menu cha sẽ hiển thị trong menu chính của phần mềm chỉ khi Menu cha đó có Menu con.
+Thêm Menu con 
+Để thêm Menu con  ta cần chọn Menu cha và chọn loại liên kết với Menu
+Nếu chọn lại áp dụng là Thêm ứng dụng thì nội dung người truy cập sẽ thấy là những ứng dụng đã tạo ở phần Quản lý ứng dụng.
+Nếu chọn loại áp dụng là Thêm báo cáo thì nội dung người truy cập sẽ thấy là những báo cáo được tạo ở phần quản lý báo cáo.
+Nếu chọn link liên kết người tạo cần nhập link liên kết để một trang khác của phần mềm hoặc một web khác ngoài phần mềm. Khi nhấn vào menu đó sẽ tự động chuyển đến trang có đường link đã liên kết.
+Chỉnh sửa menu
+Để chỉnh sửa Menu ta nhấn vào biểu tượng bánh răng ở cột Hiệu chỉnh sau đó chọn Chỉnh sửa
+Khi form giao diện chỉnh sửa hiện ra ta thực hiện chỉnh sửa cần thiết và nhấn Xác nhận để lưu lại dữ liệu vào hệ thống hoặc nhấn Hủy để xóa dữ liệu trong form.
+Hình bên dưới là đang thực hiện chỉnh sửa trên Menu con.
+Trong phần chỉnh sửa của Menu cha ta chỉ có thể chỉnh sửa tên và trạng thái hoạt động.
+Cấu hình phân quyền cho menu
+Chức năng Cấu hình phân quyền của menu dùng để quản trị viên cần phân quyền truy cập Menu cho từng đơn vị hoặc vai trò hoặc người dùng cụ thể để đảm bảo chỉ những người phù hợp mới được phép truy cập Menu.
+Để thực hiện cấu hình phân quyền ta chọn nhấn vào hình bánh răng trong cột Hiệu chỉnh và chọn Cấu hình Phân quyền.
+Khi form Cấu hình phân quyền hiển thị tạ chọn những phân quyền cần thiết sau đó nhấn Lưu để lưu phân quyền vào hệ thống hoặc nhấn Xóa để xóa dữ liệu trong form.
+Xóa menu
+Để xóa một hoặc nhiều Menu ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các Menu ra khỏi hệ thống. Sau khi Menu bị xóa thì nó cũng sẽ không xuất hiện bên Menu chính của phần mềm.
+Quản lý báo cáo
+Chức năng Quản lý báo cáo cho phép quản trị viên tạo báo cáo liên kết với từng ứng dụng. Người dùng được phân quyền sẽ nhìn thấy và truy cập báo cáo tương ứng trong quá trình sử dụng hệ thống.
+Thêm mới báo cáo
+Muốn thêm mới báo cáo ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin báo cáo muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Hủy để xóa dữ liệu vừa nhập. Một ứng dụng chỉ được tạo 1 loại báo REPORT  và 1 loại DASHBOARD.
+Chỉnh sửa báo cáo
+Để chỉnh sửa báo cáo ta tìm đến cột Hiệu chỉnh, tại dòng của trường dữ liệu đó ta nhấn vào biểu tượng chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Xác nhận để cập nhật thông tin báo cáo hoặc nhấn Hủy để xóa dữ liệu trong form.
+Xóa báo cáo
+Ta có thể xóa một hoặc nhiều báo cáo bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các báo cáo khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như báo cáo đó đã có thể truy cập được thoogn qua Menu.
+Quản lý quy trình
+Chức năng Quản lý quy trình cho phép người quản trị tạo, chỉnh sửa và quản lý các quy trình có thể dùng chung trong hệ thống. Mỗi quy trình có nhiều bước phê duyệt, gắn với phòng ban và vai trò cụ thể.
+ 
+Thêm mới quy trình
+Muốn thêm mới quy trình ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin quy trình muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy để hủy thao tác.
+Chỉnh sửa quy trình
+Để chỉnh sửa quy trình, ta tìm đến cột Hiệu chỉnh, tại dòng của quy trình đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu để cập nhật thông tin quy trình hoặc nhấn Hủy để hủy thao tác.
+Lưu ý: Nếu quy trình đã được áp dụng trong hoạt động của hệ thống thì không chỉnh sửa được
+Thêm mới bước quy trình
+Nhấn Thêm mới trong form chỉnh sửa quy trình để tạo bước duyệt,  một giao diện thêm mới quy trình hiện ra bên phải sau đó ta thực hiện cấu hình cho bước. Khi nhập xong dữ liệu ta nhấn Lưu để thêm bước vào quy trình hoặc nhấn Xóa để xóa dữ liệu vừa nhập.
+Chỉnh sửa bước quy trình
+Để chỉnh sửa bước quy trình ta nhấn Chỉnh sửa ở cột Hiệu chỉnh trong form Chỉnh sửa quy trình, giao diện form chỉnh sửa sẽ hiện ra bên phải.
+Tương tự như form thêm mới, sau khi đã chỉnh sửa thông tin cần thiết ta nhấn Lưu để cập nhật bước quy trình hoăc nhấn Xóa để xóa dữ liệu trong form.
+Xóa bước quy trình
+Muốn xóa bước quy trình ta chọn Xóa  tại bước muốn xóa để xóa bước quy trình trong Chỉnh sửa quy trình như hình minh họa bên dưới.
+Xóa quy trình
+Để xóa một hoặc nhiều quy trình ta có thể thực hiện bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các quy trình khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như quy trình đó đã được áp dụng để ký duyệt.

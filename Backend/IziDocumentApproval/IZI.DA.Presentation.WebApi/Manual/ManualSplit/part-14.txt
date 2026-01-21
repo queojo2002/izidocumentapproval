@@ -1,0 +1,7 @@
+Hồ sơ (Profile)
+Chức năng Hồ sơ cho phép người dùng cập nhật thông tin cá nhân và thiết lập một số tùy chọn liên quan đến tài khoản của mình.
+Mở Hồ sơ bằng cách nhấn vào biểu tượng tài khoản (góc trên bên phải) sau đó chọn Cài đặt
+Cập nhật thông tin cá nhân
+Ta có thể thay đổi một số thông tin cá nhân nếu cần thiết sau đó nhấn Lưu
+Đổi mật khẩu
+Ta có thể thay đổi mật khẩu nếu muốn sau đó nhấn Lưu

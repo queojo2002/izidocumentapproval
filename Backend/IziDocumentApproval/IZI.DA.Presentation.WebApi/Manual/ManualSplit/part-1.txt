@@ -1,0 +1,48 @@
+
+1. Mục đích sử dụng
+Tài liệu hướng dẫn cách sử dụng các chức năng của phần mềm IZIWORK.
+2. Danh mục các chức năng chính
+Trang chủ 
+Tài liệu mẫu
+Quản lý văn bản 
+Văn bản đi
+Văn bản đến
+Văn bản nội bộ
+Quản lý công việc
+Công việc
+Quản lý ứng dụng
+Trường dữ liệu
+Danh mục
+Ứng dụng
+Ứng dụng chi tiết
+Menu
+Báo cáo
+Quy trình
+Quản văn bản
+Loại văn bản
+Mức độ mật
+Mức độ khẩn
+Đối tác
+Hồ sơ
+Quản hệ thống
+Người dùng
+Đơn vị/phòng ban
+Quyền người dùng
+Loại người dùng
+Thông báo
+Trạng thái
+Hồ sơ
+Công ty
+Tài khoản kế toán
+KH
+PL
+Công thức
+Phân loại
+Đối tượng
+Thuế VAT
+Đơn vị tính
+Kỳ kế toán
+ứng dụng
+Báo cáo
+Hồ sơ
+Thông báo

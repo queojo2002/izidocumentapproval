@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CloudinaryDotNet" Version="1.27.9" />
+    <PackageReference Include="EPPlus" Version="7.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IZI.DA.Application.Dto\IZI.DA.Application.Dto.csproj" />
+    <ProjectReference Include="..\IZI.DA.Application.Utilities\IZI.DA.Application.Utilities.csproj" />
+    <ProjectReference Include="..\IZI.DA.Domain.Core\IZI.DA.Domain.Core.csproj" />
+    <ProjectReference Include="..\IZI.DA.Presentation.Validation\IZI.DA.Presentation.Validation.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,2 @@
+Trang chủ
+Giao diện trang chủ (Dashboard) là nơi tổng hợp thông tin tổng quan và thống kê nhanh liên quan đến hoạt động quản lý phiếu, người dùng và đơn vị/phòng ban trong hệ thống.

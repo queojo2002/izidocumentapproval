@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký dùng thử IZI WORK</title>
+    <link rel="stylesheet" type="text/css" href="css/form.css" />
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+	<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+
+<body>
+    <div id="container">
+        <div class="wrap-register popup">
+            <div class="register-form validate-form hkd-mode">
+                <span class="register-form-title">
+                    Đăng ký dùng thử IZIWORK
+                </span>
+
+                <div class="register-form-content">
+                    <!-- Đã sử dụng? -->
+                    <div class="form-subtitle">
+                        <span res-key="FormRegister_SubTitle">Bạn đã sử dụng IZI WORK?</span>
+                        <a href="javascript:void(0)" res-key="FormRegister_SubTitleLogin">Đăng nhập</a>
+                    </div>
+
+                    <!-- Chọn sản phẩm -->
+                    <div class="wrap-input apps-wrap validate-input flex-1 reg-live-search-wrap">
+                        <span objname="jAppTitle" class="input-label">Chọn sản phẩm dùng thử</span>
+                        <select id="productSelect" class="input ap-lg-input reg-input-search-box">
+                            <option value="IZIWORK">IZIWORK</option>
+                        </select>
+                        <span class="error-info">Bạn chưa chọn sản phẩm</span>
+                    </div>
+
+                    <!-- Loại hình kinh doanh -->
+                    <div class="name-container">
+                        <div class="wrap-input reg-businesstype-wrap validate-input flex-1">
+                            <span class="input-label">Loại hình kinh doanh</span>
+                            <label class="business-type-item">
+                                <input type="radio" name="businessType" value="0" checked>
+                                <span>Doanh nghiệp</span>
+                            </label>
+
+                            <label class="business-type-item">
+                                <input type="radio" name="businessType" value="1">
+                                <span>Hộ kinh doanh</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- CCCD -->
+                    <div class="name-container" for-hkd>
+                        <div class="wrap-input cccd-wrap validate-input flex-1 left-input reg-live-search-wrap">
+                            <span class="input-label">CCCD chủ hộ</span>
+                            <input id="cccdInput" objname="jCCCD" class="input ap-lg-input" type="text" maxlength="12"
+                                placeholder="Nhập số CCCD chủ hộ" />
+                            <span class="error-info">Vui lòng nhập CCCD đúng định dạng (12 chữ số)</span>
+                            <span id="cccdCount" class="char-count">0/12</span>
+                        </div>
+                    </div>
+
+                    <!-- Mã số thuế & Tên công ty -->
+                    <div class="name-container" for-tenant>
+                        <div class="wrap-input taxcode-search-wrap validate-input flex-1 left-input reg-live-search-wrap">
+                            <span class="input-label">Mã số thuế</span>
+                            <input objname="jTaxCodeSearch" class="input ap-lg-input" type="text"
+                                placeholder="Nhập mã số thuế" />
+                            <span class="error-info">Vui lòng nhập mã số thuế</span>
+                        </div>
+                        <div class="wrap-input tenant-wrap validate-input flex-1 right-input">
+                            <span class="input-label">Tên công ty</span>
+                            <input objname="jTenant" class="input ap-lg-input" type="text"
+                                placeholder="Nhập tên công ty" />
+                            <span class="error-info">Vui lòng nhập tên đơn vị</span>
+                        </div>
+                    </div>
+
+                    <!-- Mã số thuế & Tên hộ kinh doanh -->
+                    <div class="name-container" for-hkd>
+                        <div class="wrap-input taxcode-input-wrap validate-input flex-1 left-input">
+                            <span class="input-label">Mã số thuế</span>
+                            <input objname="jTaxCodeInput" class="input ap-lg-input" type="text"
+                                placeholder="Nhập mã số thuế" />
+                            <span class="error-info">Vui lòng nhập mã số thuế</span>
+                        </div>
+                        <div class="wrap-input tenant-hkd-wrap validate-input flex-1 right-input">
+                            <span class="input-label">Tên hộ kinh doanh</span>
+                            <input objname="jTenantHKD" class="input ap-lg-input" type="text"
+                                placeholder="Nhập tên hộ kinh doanh" />
+                            <span class="error-info">Vui lòng nhập tên hộ kinh doanh</span>
+                        </div>
+                    </div>
+
+                    <!-- Họ & Tên -->
+                    <div class="name-container">
+                        <div class="wrap-input lastname-wrap validate-input flex-1 left-input">
+                            <span class="input-label">Họ và đệm</span>
+                            <input objname="jLastName" class="input ap-lg-input" type="text"
+                                placeholder="Nhập họ và đệm" />
+                            <span class="error-info">Vui lòng nhập họ và đệm</span>
+                        </div>
+                        <div class="wrap-input firstname-wrap validate-input flex-1 right-input">
+                            <span class="input-label">Tên</span>
+                            <input objname="jFirstName" class="input ap-lg-input" type="text" placeholder="Nhập tên" />
+                            <span class="error-info">Vui lòng nhập tên</span>
+                        </div>
+                    </div>
+
+                    <!-- Email & SĐT -->
+                    <div class="name-container">
+                        <div class="wrap-input email-wrap validate-input flex-1 left-input">
+                            <span class="input-label">Email</span>
+                            <input objname="jEmail" class="input ap-lg-input" type="text" placeholder="Nhập email" />
+                            <span class="error-info">Vui lòng nhập email</span>
+                            <span objname="jExistInfo" class="account-exist-info"></span>
+                        </div>
+                        <div class="wrap-input phone-wrap validate-input flex-1 right-input">
+                            <span class="input-label">Số điện thoại</span>
+                            <input objname="jPhone" class="input ap-lg-input" type="text"
+                                placeholder="Nhập số điện thoại" />
+                            <span class="error-info">Vui lòng nhập số điện thoại</span>
+                        </div>
+                    </div>
+
+                    <!-- Vị trí công việc -->
+                    <div class="name-container" for-tenant>
+                        <div class="wrap-input jobposition-wrap validate-input flex-1 left-input">
+                            <span class="input-label">Vị trí công việc</span>
+                            <select objname="jJobPosition" class="input ap-lg-input">
+                                <option value="">-- Chọn vị trí công việc --</option>
+                                <option value="ceo">Chủ tịch / Founder / CEO</option>
+                                <option value="gd">Giám đốc</option>
+                                <option value="ql">Quản lý</option>
+                                <option value="nv">Nhân viên</option>
+                                <option value="sv">Sinh viên</option>
+                                <option value="other">Vị trí khác</option>
+                            </select>
+                            <span class="error-info">Vui lòng chọn vị trí công việc</span>
+                        </div>
+                        <div class="wrap-input validate-input flex-1 right-input wrap-no-field" style="height:1px;">
+                        </div>
+                    </div>
+
+                    <!-- Mã nhân viên -->
+                    <div objname="jSalerMISA" class="wrap-input" style="display:none">
+                        <span class="input-label">Mã nhân viên MISA</span>
+                        <input objname="jSalerCode" class="input ap-lg-input" type="text"
+                            placeholder="Nhập mã nhân viên MISA" />
+                    </div>
+                </div>
+
+                <!-- Đồng ý điều khoản -->
+                <div class="privacy-title">
+                    <label>
+                        <input type="checkbox" id="agree-terms"> Tôi đồng ý với điều khoản
+                    </label>
+                </div>
+
+                <!-- Nút submit -->
+                <div id="register-btn" class="submit-btn disable">Đăng ký</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const radios = document.querySelectorAll('input[name="businessType"]');
+    const tenantFields = document.querySelectorAll("[for-tenant]");
+    const hkdFields = document.querySelectorAll("[for-hkd]");
+    const agreeCheckbox = document.querySelector("#agree-terms");
+    const registerButton = document.querySelector("#register-btn");
+
+    let selectedType = null;
+
+    function toggleFormFields(type) {
+        if (type === "0") { // Doanh nghiệp
+            tenantFields.forEach(f => f.style.display = "flex");
+            hkdFields.forEach(f => f.style.display = "none");
+        } else if (type === "1") { // Hộ kinh doanh
+            tenantFields.forEach(f => f.style.display = "none");
+            hkdFields.forEach(f => f.style.display = "flex");
+        }
+    }
+
+    function checkEnableRegister() {
+        if (agreeCheckbox.checked && selectedType !== null) {
+            registerButton.classList.remove("disable");
+        } else {
+            registerButton.classList.add("disable");
+        }
+    }
+
+    // ====== CCCD xử lý ======
+    const cccdInput = document.querySelector("#cccdInput");
+    const cccdCount = document.querySelector("#cccdCount");
+
+    cccdInput.addEventListener("input", function () {
+        this.value = this.value.replace(/\D/g, "").slice(0, 12);
+        cccdCount.textContent = `${this.value.length}/12`;
+
+        // gọi API khi đủ 12 số
+        //if (this.value.length === 12) {
+        //    fetch(`/api/check-cccd?cccd=${this.value}`, {
+        //        method: "GET",
+        //        headers: { "Content-Type": "application/json" }
+        //    })
+        //    .then(res => res.json())
+        //    .then(data => {
+        //        if (data.exists) {
+        //            alert("CCCD đã tồn tại trong hệ thống!");
+        //        }
+        //    })
+        //    .catch(err => console.error("Lỗi gọi API:", err));
+        //}
+    });
+    // ========================
+
+    // Gắn sự kiện cho radio
+    radios.forEach(radio => {
+        radio.addEventListener("change", function () {
+            if (this.checked) {
+                selectedType = this.value;
+                toggleFormFields(this.value);
+                checkEnableRegister();
+            }
+        });
+    });
+
+    // Khởi tạo mặc định
+    const checked = document.querySelector('input[name="businessType"]:checked');
+    if (checked) {
+        selectedType = checked.value;
+        toggleFormFields(checked.value);
+    }
+
+    // Khi đổi trạng thái checkbox
+    agreeCheckbox.addEventListener("change", checkEnableRegister);
+
+    // Chạy kiểm tra lúc load trang
+    checkEnableRegister();
+
+    // ====== Nút Đăng ký gọi API ======
+    registerButton.addEventListener("click", function () {
+        if (registerButton.classList.contains("disable")) return; // nếu chưa enable thì thoát
+
+        // gom dữ liệu từ form
+        const data = {
+            product: document.querySelector("#productSelect").value,
+            businessType: selectedType,
+            cccd: cccdInput.value,
+            taxCode: selectedType === "0" 
+                        ? document.querySelector('[objname="jTaxCodeSearch"]').value 
+                        : document.querySelector('[objname="jTaxCodeInput"]').value,
+            tenantName: selectedType === "0" 
+                        ? document.querySelector('[objname="jTenant"]').value 
+                        : document.querySelector('[objname="jTenantHKD"]').value,
+            lastName: document.querySelector('[objname="jLastName"]').value,
+            firstName: document.querySelector('[objname="jFirstName"]').value,
+            email: document.querySelector('[objname="jEmail"]').value,
+            phone: document.querySelector('[objname="jPhone"]').value,
+            jobPosition: document.querySelector('[objname="jJobPosition"]') 
+                        ? document.querySelector('[objname="jJobPosition"]').value 
+                        : null,
+            salerCode: document.querySelector('[objname="jSalerCode"]') 
+                        ? document.querySelector('[objname="jSalerCode"]').value 
+                        : null
+        };
+
+        // gọi API đăng ký
+        fetch("https://localhost:7141/api/v1/trialRegistrations/register", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data)
+        })
+        .then(res => res.json())
+        .then(result => {
+            if (result.success) {
+                Toastify({
+  text: result.message,
+  gravity: "top",
+  position: "center",
+  duration: 2000, // 2 giây
+  style: {
+    background: "linear-gradient(to right, #38ef7d, #11998e)",
+  },
+  callback: function() {
+    location.reload();
+  }
+}).showToast();
+
+            } else {
+			Toastify({
+					  text: result.message,
+					  gravity: "top",
+					  position: "center",
+					  style: {
+						background: "linear-gradient(to right, #f7971e, #ffd200)", // cam -> vàng
+						color: "#000"
+					  }
+					}).showToast();
+            }
+        })
+        .catch(err => {
+		Toastify({
+				  text: "Có lỗi xảy ra, vui lòng thử lại!",
+				  gravity: "top",
+				  position: "center",
+				  style: {
+					background: "linear-gradient(to right, #ff416c, #ff4b2b)", // đỏ hồng
+				  }
+				}).showToast();
+        });
+    });
+});
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+export interface DocumentDTO {
+  id: string;
+  referenceNumber?: string;
+  IdWorkflowTemplate: string;
+  name?: string;
+  durationDate?: Date;
+  registryId?: string;
+  status?: string;
+  documentTypeId?: string;
+  arrivalNumber?: string;
+  arrivalDate?: Date;
+  sendingDepartmentId?: string;
+  sendingDepartmentCode?: string;
+  sendingDepartmentName?: string;
+  sendingOtherDepartment?: string;
+  documentDate?: Date;
+  processingTime?: Date;
+  securityLevelId?: string;
+  urgencyLevelId?: string;
+  banBo?: number;
+  pageCount?: number;
+  description?: string;
+  profileId?: string;
+  isDeleted?: boolean;
+  created?: Date;
+  modified?: Date;
+  createdById?: string;
+  modifiedById?: string;
+  createdBy?: string;
+  modifiedBy?: string;
+  createdByFullName?: string;
+  modifiedByFullName?: string;
+  receivingDepartments?: string[];
+  requestedUserIds?: string;
+  contactInformation?: string;
+  formOfReceipt?: string;
+}

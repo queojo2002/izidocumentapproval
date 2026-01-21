@@ -1,0 +1,213 @@
+Quản lý hệ thống
+Người dùng
+Chức năng Người dùng để quản lý thông tin và cấp quyền của tất cả các người dùng trong phần mềm.
+Thêm mới người dùng
+Muốn thêm mới loại người dùng ta nhấn nút Thêm tài khoản mới và màn hình sẽ hiện thị form để nhập thông tin người dùng muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống.
+Chỉnh sửa người dùng
+Để chỉnh sửa thông tin một người dùng, ta tìm đến cột Hiệu chỉnh, tại dòng của người dùng đó ta nhấn vào hình bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu để cập nhật thông tin người dùng hoặc nhấn Làm mới mật khẩu sau đó mật khẩu sẽ được đặt lại theo mật khẩu mặc định.
+Xóa người dùng
+Ta có thể xóa một hoặc nhiều người dùng bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các người dùng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như người dùng đó đang có trong những hoạt động khác của phần mềm
+Kích hoạt trạng thái hoạt động của người dùng
+Muốn người dùng đó đi vào trạng thái hoạt động ta tích chọn một hoặc nhiều người dùng sau đó nhấn Kích hoạt … mục để chuyển trạng thái thành hoạt động và người dùng đó có thể tham gia vào các hoạt động khác của phần mềm.
+Khóa trạng thái hoạt động của người dùng
+Muốn khóa trạng thái hoạt động của người dùng ta tích chọn một hoặc nhiều người dùng muốn khóa sau đó nhấn Khóa…mục để khóa người dùng đó.
+Thay đổi mật khẩu người dùng
+Để thay đổi mật khẩu cho người dùng ta tích chọn một hoặc nhiều tài khoản rồi nhấn nút Thay đổi mât khẩu… mục để đặt mật khẩu của các người dùng thành mật khẩu mặc định trong hệ thống.
+Sau khi form xác nhận hiện ra ta nhấn nút Xác nhận để đổi mật khẩu cho các tài khoản đã chọn.
+Phân quyền người dùng
+Muốn phân quyền cho người dùng ta đến cột hiệu chỉnh nhấn vào biểu tượng bánh răng và chọn Phân quyền người dùng. Sau khi form phân quyền hiển thị ta thực hiện phân quyền bằng cách chọn 1 hoặc nhiều và nhấn Lưu để lưu dữ liệu vào hệ thống hoặc nhấn Xóa để xóa dữ liệu trong form
+Đơn vị/Phòng ban
+Chức năng Đơn vị/phòng ban giúp tạo, theo dõi và quản lý danh sách các đơn vị trong tổ chức một cách dễ dàng và trực quan.
+Thêm mới Đơn vị/phòng ban
+Muốn thêm mới đơn vị/phòng ban ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống.
+Chỉnh sửa Đơn vị/phòng ban
+Để chỉnh sửa thông tin một phòng ban, ta tìm đến cột Hiệu chỉnh, tại dòng của phòng ban đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin phòng ban hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa Đơn vị/phòng ban
+Ta có thể xóa một hoặc nhiều phòng ban bằng cách tích chọn vào các ô vuông ở công đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các đơn vị/phòng ban khỏi hệ thống.
+Lưu ý: Ta không thể xóa phòng ban nếu như phòng ban đó đang có những nhân sự trực thuộc hoặc đang có trong những hoạt động khác của phần mềm.
+Kích hoạt trạng thái hoạt động của Đơn vị/phòng ban
+Muốn đơn vị/phòng ban đi vào trạng thái hoạt động ta tích chọn 1 hoặc nhiều phòng ban sau đó nhấn Kích hoạt … mục để chuyển trạng thái thành hoạt động và đơn vị/phòng ban đó có thể tham gia vào các hoạt động khác của phần mềm.
+Khóa trạng thái hoạt động của Đơn vị/phòng ban
+Muốn khóa trạng thái hoạt động của phòng ban ta tích chọn một hoặc nhiều phòng ban muốn khóa sau đó nhấn Khóa…mục để khóa phòng ban đó.
+Xem sơ đồ tổ chức tổng quát của Đơn vị/phòng ban
+Để xem sơ đồ tổng quát các đơn vị/phòng ban ta nhấn Xem sơ đồ.
+Xem sơ đồ tổ chức của từng Đơn vị/phòng ban
+Để xem sơ đồ của từng đơn vị của phòng ban ta nhấn vào biểu tượng hình sơ đồ trong cột hiệu chính để xem.
+Xem sơ nhân sự của từng Đơn vị/phòng ban
+Để xem sơ đồ của từng đơn vị của phòng ban ta nhấn vào biểu tượng hình người trong cột hiệu chính để xem.
+Để thêm nhân sự trong phòng ban ta nhấn nút Thêm nhân sự, sau khi gioa diện hiển thị ta thêm và bỏ nhân sự trong phòng ban đó và nhấn Xác nhận.
+Lưu ý: Ta không thể bỏ nhân viên ra khỏi phòng ban này nếu phòng ban này đang là phòng ban chính của nhân viên đó.
+Quyền người dùng
+Thêm mới quyền người dùng
+Muốn thêm mới quyền người dùng ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin quyền người dùng muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Xóa để xóa dữ liệu vừa nhập.
+Chỉnh sửa quyền người dùng
+Để chỉnh sửa thông tin một quyền người dùng, ta tìm đến cột Hiệu chỉnh, tại dòng của người dùng đó ta nhấn vào hình bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin hoặc nhấn Xóa để xóa dữ liệu trong form.
+Những người dùng có vai trò nào sẽ được sử dụng những chức năng tương ứng với các chức năng được cấp quyền của vai trò đó.
+Xóa quyền người dùng
+Ta có thể xóa một hoặc nhiều quyền người dùng bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các quyền người dùng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như quyền người dùng đó đã được cấp cho tài khoản hoặc các hoạt động của phần mềm.
+Loại người dùng
+Thêm mới loại người dùng
+Muốn thêm mới loại người dùng ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin loại người dùng muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa loại người dùng
+Để chỉnh sửa thông tin một loại người dùng, ta tìm đến cột Hiệu chỉnh, tại dòng của loại người dùng đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin loại người dùng hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa loại người dùng
+Ta có thể xóa một hoặc nhiều loại người dùng bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các loại người dùng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như loại người dùng đó đang có những nhân sự trực thuộc hoặc đang có trong những hoạt động khác của phần mềm.
+Thông báo
+Chức năng “Quản lý Thông báo” dùng để tạo, quản lý và hiển thị các thông báo nội bộ trong hệ thống.
+Thông báo có thể được dùng để:
+Thông tin các sự kiện nội bộ (họp, lễ ký kết, sinh nhật công ty, v.v.)
+Thông báo nghỉ lễ, lịch làm việc
+Hiển thị banner quảng bá hoặc tin tức nội bộ trên trang chủ
+Thêm mới thông báo
+Muốn thêm mới thông báo ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin thông báo muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form.
+Chỉnh sửa thông báo
+Để chỉnh sửa thông tin một thông báo, ta tìm đến cột Hiệu chỉnh, tại dòng của người dùng đó ta nhấn vào hình bánh răng và chọn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật để cập nhật thông tin hoặc nhấn Hủy để đóng form.
+Xem trước thông báo
+Để xem trước thông tin một thông báo, ta tìm đến cột Hiệu chỉnh, tại dòng của người dùng đó ta nhấn vào hình bánh răng và chọn Xem.
+Xóa thông báo
+Ta có thể xóa một hoặc nhiều thông báo bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các thông báo khỏi hệ thống.
+Trạng thái
+Chức năng Trạng thái cho phép người quản trị định nghĩa, chỉnh sửa và quản lý các trạng thái duyệt trong hệ thống. Việc quản lý trạng thái giúp người dùng dễ dàng theo dõi tiến độ.
+Thêm mới trạng thái
+Muốn thêm mới trạng thái ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa trạng thái
+Để chỉnh sửa thông tin một trạng thái, ta tìm đến cột Hiệu chỉnh, tại dòng của trạng thái đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin trạng thái hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa trạng thái
+Ta có thể xóa một hoặc nhiều trạng thái bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các trạng thái khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như trạng thái đó đang có những nhân sự trực thuộc hoặc đang có trong những hoạt động khác của phần mềm.
+Hồ sơ
+Chức năng Hồ sơ cho phép quản trị viên tạo, chỉnh sửa và quản lý danh sách các loại hồ sơ trong hệ thống.
+Thêm mới hồ sơ
+Muốn thêm mới hồ sơ ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa hồ sơ
+Để chỉnh sửa thông tin một hồ sơ, ta tìm đến cột Hiệu chỉnh, tại dòng của hồ sơ đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin hồ sơ hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa hồ sơ
+Ta có thể xóa một hoặc nhiều hồ sơ bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các hồ sơ khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như hồ sơ đó đang có trong những hoạt động khác của phần mềm.
+Công ty
+Chức năng Công ty cho phép quản trị viên khai báo và quản lý thông tin các công ty/doanh nghiệp trong hệ thống.
+Thêm mới công ty
+Muốn thêm mới công ty ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa công ty
+Để chỉnh sửa thông tin một công ty, ta tìm đến cột Hiệu chỉnh, tại dòng của công ty đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin công ty hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa công ty
+Ta có thể xóa một hoặc nhiều công ty bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các công ty khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như công ty đó đang có những nhân sự trực thuộc hoặc đang có trong những hoạt động khác của phần mềm.
+Tài khoản kế toán
+Chức năng Tài khoản kế toán cho phép khai báo và quản lý hệ thống tài khoản kế toán sử dụng trong doanh nghiệp.
+Thêm mới tài khoản kế toán
+Muốn thêm mới tài khoản kế toán ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin và thêm tài khoản con (nếu có) trong form ta nhấn nút Lưu để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa tài khoản kế toán
+Để chỉnh sửa thông tin một tài khoản kế toán, ta tìm đến cột Hiệu chỉnh, tại dòng của tài khoản kế toán đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin tài khoản kế toán hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa tài khoản kế toán
+Ta có thể xóa một hoặc nhiều tài khoản kế toán bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các tài khoản kế toán khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như tài khoản kế toán đó đang có trong những hoạt động khác của phần mềm.
+KH
+Chức năng Quản lý KH cho phép quản trị viên khai báo và quản lý các kế hoạch (KH).
+Thêm mới KH
+Muốn thêm mới KH ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa KH
+Để chỉnh sửa thông tin một KH, ta tìm đến cột Hiệu chỉnh, tại dòng của KH đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật để cập nhật thông tin KH hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa KH
+Ta có thể xóa một hoặc nhiều KH bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các KH khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như KH đó đang có trong những hoạt động khác của phần mềm.
+PL 
+Chức năng Quản lý PL cho phép định nghĩa và quản lý các loại phân loại (ví dụ: CAPEX, OPEX, Vốn, Vay).
+Thêm mới PL
+Muốn thêm mới PL ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa PL
+Để chỉnh sửa thông tin một PL, ta tìm đến cột Hiệu chỉnh, tại dòng của PL đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin PL hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa PL
+Ta có thể xóa một hoặc nhiều PL bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các PL khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như PL đó đang có trong những hoạt động khác của phần mềm.
+Công thức 
+Chức năng Công thức cho phép định nghĩa các công thức tính toán hoặc báo cáo trong hệ thống.
+Thêm mới công thức
+Muốn thêm mới công thức ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập
+Chỉnh sửa công thức
+Để chỉnh sửa thông tin một công thức, ta tìm đến cột Hiệu chỉnh, tại dòng của công thức đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Lưu khi để cập nhật thông tin công thức hoặc nhấn Xóa nếu muốn xóa các thông tin vừa nhập.
+Xóa công thức
+Ta có thể xóa một hoặc nhiều công thức bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các công thức khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như công thức đó đang có trong những hoạt động khác của phần mềm.
+Phân loại
+Chức năng Phân loại dùng để quản lý và cấu hình các nhóm phân loại dữ liệu trong hệ thống (ví dụ: hóa đơn, phiếu thu, phiếu chi…).
+Thêm mới phân loại
+Muốn thêm mới phân loại ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn hủy thao tác.
+Chỉnh sửa phân loại
+Để chỉnh sửa thông tin một phân loại, ta tìm đến cột Hiệu chỉnh, tại dòng của phân loại đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin phân loại hoặc nhấn Hủy nếu muốn hủy thao tác.
+Xóa phân loại
+Ta có thể xóa một hoặc nhiều phân loại bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các phân loại khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như phân loại đó đang có trong những hoạt động khác của phần mềm.
+Đối tượng 
+Chức năng Đối tượng giúp quản trị viên quản lý danh sách các đối tượng liên quan trong hệ thống (khách hàng, nhà cung cấp, cá nhân…).
+Thêm mới đối tượng
+Muốn thêm mới đối tượng ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn hủy thao tác.
+Chỉnh sửa đối tượng
+Để chỉnh sửa thông tin một đối tượng, ta tìm đến cột Hiệu chỉnh, tại dòng của đối tượng đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin đối tượng hoặc nhấn Hủy nếu muốn hủy thao tác.
+Xóa đối tượng
+Ta có thể xóa một hoặc nhiều đối tượng bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các đối tượng khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như đối tượng đó đang có trong những hoạt động khác của phần mềm.
+Thuế VAT
+Chức năng Thuế VAT dùng để quản lý và cấu hình các mức thuế giá trị gia tăng (VAT) áp dụng trong hệ thống. Các mức thuế này sẽ được lựa chọn khi lập chứng từ, hóa đơn bán hàng, mua hàng… đảm bảo tính chính xác và thống nhất trong hạch toán.
+Thêm mới thuế VAT
+Muốn thêm mới thuế VAT ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn hủy thao tác.
+Chỉnh sửa thuế VAT
+Để chỉnh sửa thông tin một thuế VAT, ta tìm đến cột Hiệu chỉnh, tại dòng của thuế VAT đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin thuế VAT hoặc nhấn Hủy nếu muốn hủy thao tác.
+Xóa thuế VAT
+Ta có thể xóa một hoặc nhiều thuế VAT bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các thuế VAT khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như thuế VAT đó đang có trong những hoạt động khác của phần mềm.
+Đơn vị tính
+Chức năng Đơn vị tính dùng để quản lý và cấu hình các đơn vị đo lường như kg, gram, mét,… Các đơn vị tính này sẽ được lựa chọn khi lập chứng từ, hóa đơn, phiếu nhập xuất… giúp đảm bảo tính chính xác và thống nhất trong quản lý hàng hóa, dịch vụ.
+Thêm mới đơn vị tính
+Muốn thêm mới đơn vị tính ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn hủy thao tác.
+Chỉnh sửa đơn vị tính
+Để chỉnh sửa thông tin một đơn vị tính, ta tìm đến cột Hiệu chỉnh, tại dòng của đơn vị tính đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin đơn vị tính hoặc nhấn Hủy nếu muốn hủy thao tác.
+Xóa đơn vị tính
+Ta có thể xóa một hoặc nhiều đơn vị tính bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các đơn vị tính khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như đơn vị tính đó đang có trong những hoạt động khác của phần mềm.
+Kỳ kế toán
+Chức năng Kỳ kế toán dùng để quản lý và thiết lập các khoảng thời gian hạch toán trong hệ thống (ví dụ: theo tháng, quý, năm).
+Thêm mới kỳ kế toán
+Muốn thêm mới kỳ kế toán ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin phòng ban muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn hủy thao tác.
+Chỉnh sửa kỳ kế toán
+Để chỉnh sửa thông tin một kỳ kế toán, ta tìm đến cột Hiệu chỉnh, tại dòng của kỳ kế toán đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin kỳ kế toán hoặc nhấn Hủy nếu muốn hủy thao tác.
+Xóa kỳ kế toán
+Ta có thể xóa một hoặc nhiều kỳ kế toán bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các kỳ kế toán khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như kỳ kế toán đó đang có trong những hoạt động khác của phần mềm.

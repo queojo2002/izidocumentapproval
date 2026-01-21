@@ -1,0 +1,51 @@
+Quản trị văn bản
+Loại văn bản
+Thêm mới loại văn bản
+Muốn thêm mới loại văn bản ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin loại văn bản muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form
+Chỉnh sửa loại văn bản
+Để chỉnh sửa thông tin một loại văn bản, ta tìm đến cột Hiệu chỉnh, tại dòng của loại văn bản đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin loại văn bản hoặc nhấn Hủy nếu muốn đóng form.
+Xóa loại văn bản
+Ta có thể xóa một hoặc nhiều loại văn bản bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các loại văn bản khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như loại văn bản đó đang được áp dụng trong các văn bản.
+Mức độ mật
+Thêm mới mức độ mật
+Muốn thêm mới mức độ mật ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin mức độ mật muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form
+Chỉnh sửa mức độ mật
+Để chỉnh sửa thông tin một mức độ mật, ta tìm đến cột Hiệu chỉnh, tại dòng của mức độ mật đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin mức độ mật hoặc nhấn Hủy nếu muốn đóng form.
+Xóa mức độ mật
+Ta có thể xóa một hoặc nhiều mức độ mật bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các mức độ mật khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như mức độ mật đó đang được áp dụng trong các văn bản.
+Mức độ khẩn
+Thêm mới mức độ khẩn
+Muốn thêm mới mức độ khẩn ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin mức độ khẩn muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form
+Chỉnh sửa mức độ khẩn
+Để chỉnh sửa thông tin một mức độ khẩn, ta tìm đến cột Hiệu chỉnh, tại dòng của mức độ khẩn đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin mức độ khẩn hoặc nhấn Hủy nếu muốn đóng form.
+Xóa mức độ khẩn
+Ta có thể xóa một hoặc nhiều mức độ khẩn bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các mức độ khẩn khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như mức độ khẩn đó đang được áp dụng trong các văn bản.
+Đối tác
+Thêm mới đối tác
+Muốn thêm mới đối tác ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin đối tác muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form
+Chỉnh sửa đối tác
+Để chỉnh sửa thông tin một đối tác, ta tìm đến cột Hiệu chỉnh, tại dòng của đối tác đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin đối tác hoặc nhấn Hủy nếu muốn đóng form.
+Xóa đối tác
+Ta có thể xóa một hoặc nhiều đối tác bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các đối tác khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như đối tác đó đang được áp dụng trong các văn bản.
+Hồ sơ
+Thêm mới hồ sơ
+Muốn thêm mới hồ sơ ta nhấn nút Thêm mới và màn hình sẽ hiện thị form để nhập thông tin hồ sơ muốn thêm mới.
+Sau khi đã nhập đủ các thông tin trong form ta nhấn nút Thêm mới để lưu dữ liệu và hệ thống hoặc nhấn Hủy nếu muốn đóng form
+Chỉnh sửa hồ sơ
+Để chỉnh sửa thông tin một hồ sơ, ta tìm đến cột Hiệu chỉnh, tại dòng của hồ sơ đó, nhấn vào hình bánh răng và nhấn Chỉnh sửa.
+Khi form chỉnh sửa hiện lên ta thực hiện chỉnh sửa và nhấn nút Cập nhật khi để cập nhật thông tin hồ sơ hoặc nhấn Hủy nếu muốn đóng form.
+Xóa hồ sơ
+Ta có thể xóa một hoặc nhiều hồ sơ bằng cách tích chọn vào các ô vuông ở cột đầu tiên trong bảng sau đó nhấn nút Xóa…mục để xóa các hồ sơ khỏi hệ thống.
+Lưu ý: Ta không thể xóa nếu như hồ sơ đó đang được áp dụng trong các văn bản.
